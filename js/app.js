@@ -40,6 +40,7 @@ const btnAudio = document.getElementById('btn-audio');
 const fireworks = new FireworksCanvas(document.getElementById('fireworks-canvas'));
 
 let activeCleanup = null;
+let currentMountedScreen = null;
 
 function renderAudioIcon() {
   const muted = sound.isMuted();
@@ -59,8 +60,13 @@ function renderAudioIcon() {
        </svg>`;
 }
 
-function navigate(screenName) {
+function navigate(screenName, { force = false } = {}) {
   const target = SCREENS[screenName] ? screenName : 'home';
+
+  // Avoid unnecessary full re-mount if already mounted on the same screen
+  if (!force && currentMountedScreen === target) {
+    return;
+  }
 
   if (typeof activeCleanup === 'function') {
     activeCleanup();
@@ -68,6 +74,7 @@ function navigate(screenName) {
   }
   closeModal();
 
+  currentMountedScreen = target;
   store.state.screen = target;
   if (ACTIVE_GAME_SCREENS.has(target)) {
     store.state.lastActiveScreen = target;
