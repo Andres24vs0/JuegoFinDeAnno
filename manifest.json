@@ -1,0 +1,32 @@
+{
+  "name": "Última Ronda 2026 — Trivia Familiar",
+  "short_name": "Última Ronda",
+  "description": "Juego familiar de trivia de Fin de Año en Caracas para moderar desde un solo celular.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#04091A",
+  "theme_color": "#04091A",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

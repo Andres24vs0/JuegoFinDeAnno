@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#04091A"/>
+      <stop offset="55%" stop-color="#0B1736"/>
+      <stop offset="100%" stop-color="#132554"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="45%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="200" r="190" fill="url(#glow)"/>
+  <!-- Firework bursts -->
+  <g stroke="#FF2E93" stroke-width="6" stroke-linecap="round" opacity="0.9">
+    <line x1="126" y1="120" x2="126" y2="84"/>
+    <line x1="126" y1="156" x2="126" y2="192"/>
+    <line x1="108" y1="138" x2="72" y2="138"/>
+    <line x1="144" y1="138" x2="180" y2="138"/>
+    <line x1="113" y1="125" x2="88" y2="100"/>
+    <line x1="139" y1="151" x2="164" y2="176"/>
+    <line x1="139" y1="125" x2="164" y2="100"/>
+    <line x1="113" y1="151" x2="88" y2="176"/>
+  </g>
+  <g stroke="#06B6D4" stroke-width="5" stroke-linecap="round" opacity="0.9">
+    <line x1="388" y1="144" x2="388" y2="116"/>
+    <line x1="388" y1="172" x2="388" y2="200"/>
+    <line x1="374" y1="158" x2="346" y2="158"/>
+    <line x1="402" y1="158" x2="430" y2="158"/>
+    <line x1="378" y1="148" x2="358" y2="128"/>
+    <line x1="398" y1="168" x2="418" y2="188"/>
+  </g>
+  <!-- El Ávila silhouette -->
+  <path d="M0 378 Q95 270 198 292 Q258 212 332 278 Q425 258 512 356 L512 512 L0 512 Z" fill="#071026"/>
+  <!-- Cruz del Ávila -->
+  <g filter="drop-shadow(0 0 12px #FDE68A)">
+    <rect x="249" y="168" width="14" height="72" rx="4" fill="#FEF3C7"/>
+    <rect x="228" y="186" width="56" height="13" rx="4" fill="#FEF3C7"/>
+  </g>
+  <!-- Parque Central Twin Towers -->
+  <rect x="172" y="316" width="38" height="196" fill="#0B1838"/>
+  <rect x="220" y="316" width="38" height="196" fill="#0B1838"/>
+  <g fill="#FBBF24" opacity="0.85">
+    <rect x="180" y="332" width="6" height="6"/><rect x="196" y="332" width="6" height="6"/>
+    <rect x="180" y="352" width="6" height="6"/><rect x="196" y="352" width="6" height="6"/>
+    <rect x="228" y="332" width="6" height="6"/><rect x="244" y="332" width="6" height="6"/>
+    <rect x="228" y="352" width="6" height="6"/><rect x="244" y="352" width="6" height="6"/>
+  </g>
+  <!-- Esfera de Soto -->
+  <circle cx="348" cy="404" r="32" fill="#F97316"/>
+  <!-- 2026 Gold Badge -->
+  <text x="256" y="476" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="64" fill="#FBBF24" letter-spacing="4">2026</text>
+</svg>

@@ -1,0 +1,176 @@
+{
+  "categories": [
+    {
+      "id": "musica_80s",
+      "name": "Casete, Lápiz y Hombreras",
+      "description": "Temazos ochenteros que siguen sonando a las 2 AM.",
+      "color": "#FF2E93",
+      "icon": "🎵"
+    },
+    {
+      "id": "discovery_kids",
+      "name": "Criados por Doki",
+      "description": "Nostalgia pura de cuando el único estrés era que terminara el episodio.",
+      "color": "#22C55E",
+      "icon": "📺"
+    },
+    {
+      "id": "cine_mal_explicado",
+      "name": "Sinopsis de Mala Muerte",
+      "description": "Adivina la película famosa por su descripción más absurda y literal.",
+      "color": "#F59E0B",
+      "icon": "🎬"
+    },
+    {
+      "id": "resumen_2026",
+      "name": "Sobrevivimos al 2026",
+      "description": "Virales, estrenos y momentos icónicos de este año que se despide.",
+      "color": "#06B6D4",
+      "icon": "🎆"
+    },
+    {
+      "id": "detector_embustes",
+      "name": "Detector de Embustes",
+      "description": "Cuatro afirmaciones: caza la única verdad o descubre la gran mentira.",
+      "color": "#A855F7",
+      "icon": "🕵️"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m80_01",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué banda noruega inmortalizó en 1985 un videoclip mitad cómic a lápiz y mitad carne y hueso con el clásico \"Take On Me\"?",
+      "items": [],
+      "answer": "a-ha",
+      "note": "Si tararean el falsete del coro, igual vale si dicen el nombre correcto de la banda."
+    },
+    {
+      "id": "m80_02",
+      "categoryId": "musica_80s",
+      "prompt": "En 1983, Michael Jackson estrenó el videoclip más famoso de la historia, dirigido por John Landis y lleno de zombis bailando. ¿Cómo se llama la canción?",
+      "items": [],
+      "answer": "Thriller",
+      "note": "El álbum salió a finales de 1982, pero el videoclip se estrenó en diciembre de 1983."
+    },
+    {
+      "id": "m80_03",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué banda británica encabezada por Freddie Mercury hizo historia en el concierto Live Aid de 1985 y tiene himnos ochenteros como \"Radio Ga Ga\" y \"I Want to Break Free\"?",
+      "items": [],
+      "answer": "Queen",
+      "note": "Su presentación de 20 minutos en Wembley (1985) es considerada una de las mejores de la historia del rock."
+    },
+    {
+      "id": "dk_01",
+      "categoryId": "discovery_kids",
+      "prompt": "En \"Los Backyardigans\", cinco amigos convertían su patio trasero en aventuras musicales. Nombra al menos a 3 de los 5 personajes.",
+      "items": [],
+      "answer": "Pablo (pingüino), Tyrone (alce), Uniqua (criatura rosada), Tasha (hipopótamo) y Austin (canguro).",
+      "note": "Basta con acertar 3 nombres correctamente."
+    },
+    {
+      "id": "dk_02",
+      "categoryId": "discovery_kids",
+      "prompt": "¿Cómo se llamaba el pueblo lleno de dulces, música y acrobacias donde Sportacus intentaba que los niños hicieran ejercicio mientras Robbie Rotten conspiraba?",
+      "items": [],
+      "answer": "LazyTown (Villa Pereza)",
+      "note": "Vale tanto el nombre en inglés como en español."
+    },
+    {
+      "id": "dk_03",
+      "categoryId": "discovery_kids",
+      "prompt": "¿Cuál era el nombre del pez dorado y la mascota compañera de Doki? ¡Mentira, Doki es un perro! ¿De qué color es la gorra icónica que siempre lleva Doki?",
+      "items": [],
+      "answer": "Verde (con un collar azul y medallón amarillo).",
+      "note": "Doki es un perro blanco con manchas negras y gorra verde."
+    },
+    {
+      "id": "cme_01",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un señor con serios problemas de ira y alergia al ruido se une a un burro parlanchín para rescatar a una princesa solo porque el gobierno le invadió el terreno.",
+      "items": [],
+      "answer": "Shrek",
+      "note": "2001. Todo empezó por recuperar su pantano."
+    },
+    {
+      "id": "cme_02",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un niño es abandonado en casa por sus padres irresponsables y, en vez de llamar a la policía, diseña trampas mortales dignas de una película de terror contra dos ladrones.",
+      "items": [],
+      "answer": "Mi Pobre Angelito (Home Alone)",
+      "note": "Clásico infaltable de diciembre."
+    },
+    {
+      "id": "cme_03",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un tipo con exceso de confianza organiza una excursión familiar a una isla temática sin seguro médico y todo se sale de control cuando se va la luz.",
+      "items": [],
+      "answer": "Jurassic Park (Parque Jurásico)",
+      "note": "John Hammond literalmente dijo \"no reparamos en gastos\"... excepto en el departamento de sistemas."
+    },
+    {
+      "id": "r26_01",
+      "categoryId": "resumen_2026",
+      "prompt": "El Mundial de Fútbol 2026 hizo historia por disputarse por primera vez en tres países sede simultáneamente. ¿Cuáles fueron los 3 países anfitriones?",
+      "items": [],
+      "answer": "Estados Unidos, México y Canadá",
+      "note": "También fue el primero con 48 selecciones."
+    },
+    {
+      "id": "r26_02",
+      "categoryId": "resumen_2026",
+      "prompt": "En 2026 se cumplieron 50 años de la fundación de una de las empresas tecnológicas más famosas del mundo, nacida en un garaje en 1976. ¿De qué empresa hablamos?",
+      "items": [],
+      "answer": "Apple",
+      "note": "Fundada el 1 de abril de 1976 por Steve Jobs, Steve Wozniak y Ronald Wayne."
+    },
+    {
+      "id": "r26_03",
+      "categoryId": "resumen_2026",
+      "prompt": "En este 2026, ¿qué ciudad italiana (junto con Cortina d'Ampezzo) fue la sede de los Juegos Olímpicos de Invierno?",
+      "items": [],
+      "answer": "Milán (Milano-Cortina 2026)",
+      "note": "Se celebraron en febrero de 2026."
+    },
+    {
+      "id": "emb_01",
+      "categoryId": "detector_embustes",
+      "prompt": "3 verdades y 1 mentira sobre Venezuela: ¿Cuál es la MENTIRA?",
+      "items": [
+        "El Salto Ángel es la cascada ininterrumpida más alta del mundo.",
+        "El Relámpago del Catatumbo ocurre principalmente sobre el Lago de Maracaibo.",
+        "La Cruz del Ávila se enciende tradicionalmente desde el 1 de noviembre.",
+        "Las Torres de Parque Central fueron durante décadas los edificios más altos de Sudamérica."
+      ],
+      "answer": "Afirmación 3: La Cruz del Ávila se enciende tradicionalmente el 1 de diciembre (no el 1 de noviembre), aunque a veces han adelantado la Navidad.",
+      "note": "Las otras tres afirmaciones son completamente reales."
+    },
+    {
+      "id": "emb_02",
+      "categoryId": "detector_embustes",
+      "prompt": "3 verdades y 1 mentira sobre tradiciones de Año Nuevo: ¿Cuál es la MENTIRA?",
+      "items": [
+        "En Venezuela es tradición comer 12 uvas al ritmo de las campanadas pidiendo deseos.",
+        "Salir a dar una vuelta a la cuadra con una maleta busca atraer viajes en el nuevo año.",
+        "En Japón se comen fideos largos (Toshikoshi Soba) para simbolizar una vida larga.",
+        "En Dinamarca es tradición lanzar tomates a la puerta de los vecinos para darles buena suerte."
+      ],
+      "answer": "Afirmación 4: En Dinamarca lo que rompen contra la puerta de amigos y familiares son platos viejos, ¡no tomates!",
+      "note": "Cuantos más platos rotos amanecen frente a tu puerta, más amigos tienes."
+    },
+    {
+      "id": "emb_03",
+      "categoryId": "detector_embustes",
+      "prompt": "3 mentiras y 1 verdad sobre ciencia y curiosidades: ¿Cuál es la ÚNICA VERDAD?",
+      "items": [
+        "Los flamencos nacen de color rosado brillante desde el primer día.",
+        "Un día en Venus dura más tiempo que un año entero en Venus.",
+        "El sonido viaja más rápido en el espacio exterior que en el aire.",
+        "La Gran Muralla China es el único monumento visible a simple vista desde la Luna."
+      ],
+      "answer": "Afirmación 2: Un día sidéreo en Venus (243 días terrestres) es más largo que su año orbital (225 días terrestres).",
+      "note": "Los flamencos nacen grises, en el espacio no viaja el sonido y la Muralla no se ve a simple vista desde la Luna."
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#04091A" />
+  <meta name="description" content="Última Ronda 2026 — Juego familiar de trivia de Fin de Año en Caracas para moderar desde un solo celular." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Última Ronda" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>Última Ronda 2026 — Trivia de Fin de Año</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- Ambient Night Sky + Fireworks Canvas -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="stars-layer"></div>
+    <canvas id="fireworks-canvas"></canvas>
+
+    <!-- Stylized Caracas Night Skyline SVG -->
+    <svg class="caracas-skyline" viewBox="0 0 800 280" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="avilaBack" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#0E1E47" stop-opacity="0.92" />
+          <stop offset="100%" stop-color="#060E24" stop-opacity="0.98" />
+        </linearGradient>
+        <linearGradient id="avilaFront" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#0A1636" />
+          <stop offset="100%" stop-color="#040A1C" />
+        </linearGradient>
+        <linearGradient id="cityGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#09132E" />
+          <stop offset="100%" stop-color="#030714" />
+        </linearGradient>
+        <radialGradient id="cruzGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.85" />
+          <stop offset="35%" stop-color="#FBBF24" stop-opacity="0.35" />
+          <stop offset="100%" stop-color="#FBBF24" stop-opacity="0" />
+        </radialGradient>
+        <radialGradient id="sotoGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#FB923C" stop-opacity="0.45" />
+          <stop offset="100%" stop-color="#FB923C" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+
+      <!-- Cerro El Ávila (Back Mountain Ridge) -->
+      <path d="M-20 220 Q75 115 170 132 Q255 72 345 96 Q415 58 490 92 Q575 68 665 118 Q740 104 820 185 L820 280 L-20 280 Z" fill="url(#avilaBack)" />
+      <!-- Cerro El Ávila (Front Foothills) -->
+      <path d="M-20 235 Q110 158 225 172 Q335 126 440 155 Q560 128 690 178 Q760 165 820 215 L820 280 L-20 280 Z" fill="url(#avilaFront)" />
+
+      <!-- Cruz del Ávila (Illuminated Landmark on Mountain Peak) -->
+      <g class="cruz-del-avila" transform="translate(412, 48)">
+        <circle cx="0" cy="18" r="42" fill="url(#cruzGlow)" />
+        <rect x="-3" y="0" width="6" height="36" rx="2" fill="#FEF9C3" />
+        <rect x="-14" y="9" width="28" height="5.5" rx="2" fill="#FEF9C3" />
+        <!-- Little warm bulb highlights -->
+        <circle cx="0" cy="4" r="1.4" fill="#FFFFFF" />
+        <circle cx="0" cy="12" r="1.6" fill="#FFFFFF" />
+        <circle cx="-9" cy="12" r="1.3" fill="#FFFFFF" />
+        <circle cx="9" cy="12" r="1.3" fill="#FFFFFF" />
+        <circle cx="0" cy="22" r="1.3" fill="#FFFFFF" />
+        <circle cx="0" cy="31" r="1.3" fill="#FFFFFF" />
+      </g>
+
+      <!-- City Skyline Base & Buildings -->
+      <g fill="url(#cityGrad)">
+        <!-- Left buildings -->
+        <rect x="0" y="218" width="44" height="62" />
+        <rect x="40" y="200" width="38" height="80" />
+        <rect x="74" y="212" width="46" height="68" />
+        <rect x="116" y="192" width="34" height="88" />
+        <rect x="148" y="208" width="42" height="72" />
+
+        <!-- Parque Central Twin Towers (Torres Gemelas) -->
+        <g>
+          <!-- Torre Oeste -->
+          <rect x="206" y="128" width="36" height="152" />
+          <rect x="212" y="120" width="24" height="8" />
+          <rect x="223" y="106" width="2" height="14" />
+          <!-- Torre Este -->
+          <rect x="252" y="128" width="36" height="152" />
+          <rect x="258" y="120" width="24" height="8" />
+          <rect x="269" y="106" width="2" height="14" />
+          <!-- Podium connector -->
+          <rect x="196" y="232" width="102" height="48" />
+        </g>
+
+        <!-- Mid-city buildings -->
+        <rect x="302" y="206" width="36" height="74" />
+        <rect x="334" y="186" width="44" height="94" />
+        <rect x="374" y="214" width="50" height="66" />
+        <rect x="420" y="196" width="38" height="84" />
+        <rect x="454" y="212" width="46" height="68" />
+
+        <!-- Obelisco de Altamira -->
+        <g>
+          <polygon points="528,142 534,142 537,242 525,242" fill="#0F1F4A" />
+          <polygon points="528,142 531,134 534,142" fill="#FDE68A" />
+          <rect x="518" y="242" width="26" height="38" />
+        </g>
+
+        <!-- Right buildings -->
+        <rect x="554" y="198" width="42" height="82" />
+        <rect x="592" y="214" width="48" height="66" />
+        <rect x="636" y="190" width="40" height="90" />
+        <rect x="720" y="206" width="44" height="74" />
+        <rect x="760" y="220" width="46" height="60" />
+      </g>
+
+      <!-- Esfera de Soto (Iconic Orange Kinetic Sculpture) -->
+      <g transform="translate(696, 232)">
+        <circle cx="0" cy="0" r="28" fill="url(#sotoGlow)" />
+        <g stroke="#F97316" stroke-width="1.8" stroke-linecap="round" opacity="0.92">
+          <line x1="-14" y1="-9" x2="-14" y2="9" />
+          <line x1="-10" y1="-14" x2="-10" y2="14" />
+          <line x1="-6" y1="-17" x2="-6" y2="17" />
+          <line x1="-2" y1="-18" x2="-2" y2="18" />
+          <line x1="2" y1="-18" x2="2" y2="18" />
+          <line x1="6" y1="-17" x2="6" y2="17" />
+          <line x1="10" y1="-14" x2="10" y2="14" />
+          <line x1="14" y1="-9" x2="14" y2="9" />
+        </g>
+        <rect x="-18" y="22" width="36" height="26" fill="#050B1D" />
+      </g>
+
+      <!-- Glowing City Windows & Antenna Lights -->
+      <g class="city-windows">
+        <!-- Red aviation beacons on Parque Central -->
+        <circle cx="224" cy="106" r="2" fill="#FB7185" class="beacon-blink" />
+        <circle cx="270" cy="106" r="2" fill="#FB7185" class="beacon-blink" />
+
+        <!-- Warm golden windows -->
+        <g fill="#FBBF24" opacity="0.72">
+          <rect x="48" y="210" width="4" height="4" /><rect x="60" y="210" width="4" height="4" />
+          <rect x="54" y="224" width="4" height="4" /><rect x="124" y="204" width="4" height="4" />
+          <rect x="136" y="216" width="4" height="4" /><rect x="160" y="220" width="4" height="4" />
+          <!-- Parque Central windows -->
+          <rect x="213" y="140" width="4" height="4" /><rect x="229" y="140" width="4" height="4" />
+          <rect x="221" y="152" width="4" height="4" /><rect x="213" y="164" width="4" height="4" />
+          <rect x="229" y="176" width="4" height="4" /><rect x="213" y="192" width="4" height="4" />
+          <rect x="221" y="208" width="4" height="4" />
+          <rect x="259" y="144" width="4" height="4" /><rect x="275" y="144" width="4" height="4" />
+          <rect x="267" y="160" width="4" height="4" /><rect x="259" y="174" width="4" height="4" />
+          <rect x="275" y="188" width="4" height="4" /><rect x="267" y="204" width="4" height="4" />
+          <!-- Mid & right windows -->
+          <rect x="344" y="198" width="4" height="4" /><rect x="360" y="208" width="4" height="4" />
+          <rect x="344" y="220" width="4" height="4" /><rect x="430" y="208" width="4" height="4" />
+          <rect x="442" y="222" width="4" height="4" /><rect x="564" y="210" width="4" height="4" />
+          <rect x="578" y="222" width="4" height="4" /><rect x="646" y="202" width="4" height="4" />
+          <rect x="660" y="216" width="4" height="4" /><rect x="732" y="218" width="4" height="4" />
+          <rect x="746" y="232" width="4" height="4" />
+        </g>
+
+        <!-- Cool cyan/magenta accent windows -->
+        <g fill="#38BDF8" opacity="0.58">
+          <rect x="16" y="230" width="4" height="4" /><rect x="88" y="224" width="4" height="4" />
+          <rect x="229" y="158" width="4" height="4" /><rect x="259" y="198" width="4" height="4" />
+          <rect x="314" y="218" width="4" height="4" /><rect x="392" y="226" width="4" height="4" />
+          <rect x="472" y="226" width="4" height="4" /><rect x="608" y="228" width="4" height="4" />
+          <rect x="646" y="230" width="4" height="4" />
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Main App Shell -->
+  <div class="app-shell">
+    <header class="top-bar" id="top-bar">
+      <button type="button" class="icon-btn" id="btn-home" aria-label="Ir al inicio" title="Inicio">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 10.5 12 3l9 7.5" />
+          <path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5" />
+        </svg>
+      </button>
+
+      <div class="top-bar-center" id="top-bar-title">
+        <span class="top-brand">Última Ronda 2026</span>
+      </div>
+
+      <div class="top-bar-actions">
+        <button type="button" class="icon-btn" id="btn-audio" aria-label="Activar o silenciar sonido" title="Sonido">
+          <!-- Icon rendered by JS -->
+        </button>
+      </div>
+    </header>
+
+    <main id="screen-root" class="screen-root" aria-live="polite"></main>
+  </div>
+
+  <!-- Toast notification container -->
+  <div id="toast-container" class="toast-container" aria-live="assertive"></div>
+
+  <!-- Modal container -->
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
