@@ -40,137 +40,2252 @@
     {
       "id": "m80_01",
       "categoryId": "musica_80s",
-      "prompt": "¿Qué banda noruega inmortalizó en 1985 un videoclip mitad cómic a lápiz y mitad carne y hueso con el clásico \"Take On Me\"?",
+      "prompt": "¿Qué banda noruega canta 'Take On Me' (1985), famosa por su videoclip en blanco y negro estilo cómic dibujado a lápiz?",
       "items": [],
       "answer": "a-ha",
-      "note": "Si tararean el falsete del coro, igual vale si dicen el nombre correcto de la banda."
+      "note": "El videoclip mezcló actores reales con más de 3.000 dibujos a mano."
     },
     {
       "id": "m80_02",
       "categoryId": "musica_80s",
-      "prompt": "En 1983, Michael Jackson estrenó el videoclip más famoso de la historia, dirigido por John Landis y lleno de zombis bailando. ¿Cómo se llama la canción?",
+      "prompt": "¿Qué canción de Michael Jackson de 1982 tiene un icónico videoclip de 14 minutos lleno de zombis bailando?",
       "items": [],
       "answer": "Thriller",
-      "note": "El álbum salió a finales de 1982, pero el videoclip se estrenó en diciembre de 1983."
+      "note": "Fue dirigido por John Landis y narrado al final por Vincent Price."
     },
     {
       "id": "m80_03",
       "categoryId": "musica_80s",
-      "prompt": "¿Qué banda británica encabezada por Freddie Mercury hizo historia en el concierto Live Aid de 1985 y tiene himnos ochenteros como \"Radio Ga Ga\" y \"I Want to Break Free\"?",
+      "prompt": "Completa la letra de Hombres G ('Devuélveme a mi chica'): 'Sufre mamón, devuélveme a mi chica, o te retorcerás entre...'",
       "items": [],
-      "answer": "Queen",
-      "note": "Su presentación de 20 minutos en Wembley (1985) es considerada una de las mejores de la historia del rock."
+      "answer": "Polvos pica-pica",
+      "note": "Clásico español de 1985 infaltable en fiestas."
+    },
+    {
+      "id": "m80_04",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué canción de Survivor (1982) es el tema principal inolvidable de la película 'Rocky III'?",
+      "items": [],
+      "answer": "Eye of the Tiger",
+      "note": "Sylvester Stallone se la encargó a la banda cuando Queen no le cedió 'Another One Bites the Dust'."
+    },
+    {
+      "id": "m80_05",
+      "categoryId": "musica_80s",
+      "prompt": "Completa el coro de Bon Jovi ('Livin' on a Prayer'): 'Whoa, we're half way there / Whoa-oh...'",
+      "items": [],
+      "answer": "Livin' on a prayer",
+      "note": "Lanzada en 1986 en el álbum Slippery When Wet."
+    },
+    {
+      "id": "m80_06",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué cantante estadounidense lanzó en 1983 el himno ochentero 'Girls Just Want to Have Fun'?",
+      "items": [],
+      "answer": "Cyndi Lauper",
+      "note": "Aunque muchos creen que es original de ella, era un cover de Robert Hazard (1979)."
+    },
+    {
+      "id": "m80_07",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué banda de rock lanzó el clásico 'Sweet Child o' Mine' en 1987, con uno de los riffs de guitarra más famosos de la historia?",
+      "items": [],
+      "answer": "Guns N' Roses",
+      "note": "Slash inventó el riff inicial como un simple ejercicio de calentamiento."
+    },
+    {
+      "id": "m80_08",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué canción de Luis Miguel (1988) tuvo un famoso videoclip donde él entrena como cadete en el Colegio Militar de México?",
+      "items": [],
+      "answer": "La Incondicional",
+      "note": "Se cortó su icónica melena para grabar el video."
+    },
+    {
+      "id": "m80_09",
+      "categoryId": "musica_80s",
+      "prompt": "¿Durante la presentación en vivo de qué canción estrenó Michael Jackson el paso del 'Moonwalk' en 1983?",
+      "items": [],
+      "answer": "Billie Jean",
+      "note": "Ocurrió en el especial televisivo Motown 25."
+    },
+    {
+      "id": "m80_10",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué banda argentina liderada por Gustavo Cerati canta los clásicos ochenteros 'Persiana Americana' y 'Cuando Pase el Temblor'?",
+      "items": [],
+      "answer": "Soda Stereo",
+      "note": "Pilar del rock en español de los 80."
+    },
+    {
+      "id": "m80_11",
+      "categoryId": "musica_80s",
+      "prompt": "Adivina la canción por su letra: 'If there's something strange in your neighborhood, who you gonna call?'",
+      "items": [],
+      "answer": "Ghostbusters (Ray Parker Jr.)",
+      "note": "Tema de Los Cazafantasmas (1984)."
+    },
+    {
+      "id": "m80_12",
+      "categoryId": "musica_80s",
+      "prompt": "¿En qué famosa ciudad italiana se grabó el icónico videoclip de 'Like a Virgin' de Madonna (1984), donde navega en góndola?",
+      "items": [],
+      "answer": "Venecia",
+      "note": "En el video también pasea un león real por las calles."
+    },
+    {
+      "id": "m80_13",
+      "categoryId": "musica_80s",
+      "prompt": "Completa la letra de Toto ('Africa', 1982): 'I bless the rains down in...'",
+      "items": [],
+      "answer": "Africa",
+      "note": "Ganó nueva vida décadas después gracias a los memes."
+    },
+    {
+      "id": "m80_14",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué película de 1987 ganó el Óscar a Mejor Canción Original por '(I've Had) The Time of My Life' y su famosa escena del salto?",
+      "items": [],
+      "answer": "Dirty Dancing",
+      "note": "Interpretada por Bill Medley y Jennifer Warnes."
+    },
+    {
+      "id": "m80_15",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué banda británica canta 'Every Breath You Take' (1983), una canción que muchos ponen en bodas aunque en realidad habla de un acosador?",
+      "items": [],
+      "answer": "The Police",
+      "note": "Escrita por Sting tras separarse de su primera esposa."
+    },
+    {
+      "id": "m80_16",
+      "categoryId": "musica_80s",
+      "prompt": "¿De qué famosa telenovela venezolana de 1982 fue tema principal 'Solo Pienso en Ti', cantada por Guillermo Dávila?",
+      "items": [],
+      "answer": "Ligia Elena",
+      "note": "Guillermo Dávila también protagonizó la novela junto a Alba Roversi."
+    },
+    {
+      "id": "m80_17",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué cantante venezolana rompió récords en 1985 con el tema 'Sé Cómo Duele' y el álbum 'Amor a Millón'?",
+      "items": [],
+      "answer": "Karina",
+      "note": "Compuesta por Rudy La Scala."
+    },
+    {
+      "id": "m80_18",
+      "categoryId": "musica_80s",
+      "prompt": "Completa el verso de Journey ('Don't Stop Believin'', 1981): 'Just a small town girl, livin' in a...'",
+      "items": [],
+      "answer": "Lonely world",
+      "note": "La canción más descargada del siglo XX en la era digital."
+    },
+    {
+      "id": "m80_19",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué película de aviones de combate de 1986 ganó el Óscar a Mejor Canción Original con 'Take My Breath Away' de Berlin?",
+      "items": [],
+      "answer": "Top Gun",
+      "note": "Protagonizada por Tom Cruise."
+    },
+    {
+      "id": "m80_20",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué canción de 1987 de Rick Astley se convirtió décadas después en la broma más famosa de internet ('Rickroll')?",
+      "items": [],
+      "answer": "Never Gonna Give You Up",
+      "note": "Fue número 1 en 25 países cuando salió."
+    },
+    {
+      "id": "m80_21",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué grupo español de los 80 canta 'Cruz de Navajas', 'Hijo de la Luna' y 'Me Cuesta Tanto Olvidarte'?",
+      "items": [],
+      "answer": "Mecano",
+      "note": "Integrado por Ana Torroja y los hermanos Nacho y José María Cano."
+    },
+    {
+      "id": "m80_22",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué legendario guitarrista de rock grabó el solo de guitarra de 'Beat It' de Michael Jackson (1982) completamente gratis?",
+      "items": [],
+      "answer": "Eddie Van Halen",
+      "note": "Lo grabó en menos de media hora como favor a Quincy Jones."
+    },
+    {
+      "id": "m80_23",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué dúo pop de los 80, formado por George Michael y Andrew Ridgeley, cantaba 'Wake Me Up Before You Go-Go' y 'Last Christmas'?",
+      "items": [],
+      "answer": "Wham!",
+      "note": "El título nació de una nota mal escrita que Ridgeley dejó a sus padres."
+    },
+    {
+      "id": "m80_24",
+      "categoryId": "musica_80s",
+      "prompt": "Adivina la canción por este fragmento: 'A quién le importa lo que yo haga, a quién le importa lo que yo diga, yo soy así y así seguiré...'",
+      "items": [],
+      "answer": "A Quién le Importa (Alaska y Dinarama)",
+      "note": "Lanzada en 1986; Thalía hizo un cover famoso en 2002."
+    },
+    {
+      "id": "m80_25",
+      "categoryId": "musica_80s",
+      "prompt": "Además de Michael Jackson, ¿qué otro cantante escribió junto a él el himno benéfico 'We Are the World' en 1985?",
+      "items": [],
+      "answer": "Lionel Richie",
+      "note": "Se grabó en una sola noche tras los American Music Awards."
+    },
+    {
+      "id": "m80_26",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué cantautor venezolano lanzó en 1984 el disco que incluía los clásicos 'Manantial de Corazón' y 'Días de Junio'?",
+      "items": [],
+      "answer": "Yordano",
+      "note": "Uno de los discos más influyentes del pop venezolano de los 80."
+    },
+    {
+      "id": "m80_27",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué banda sueca lanzó en 1986 'The Final Countdown', famosa por su épica entrada de teclado?",
+      "items": [],
+      "answer": "Europe",
+      "note": "El riff de teclado fue compuesto por Joey Tempest cuando era adolescente."
+    },
+    {
+      "id": "m80_28",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué dúo británico liderado por Annie Lennox canta 'Sweet Dreams (Are Made of This)' (1983)?",
+      "items": [],
+      "answer": "Eurythmics",
+      "note": "Fue su gran salto a la fama mundial."
+    },
+    {
+      "id": "m80_29",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué película de 1984 sobre un pueblo donde estaba prohibido bailar popularizó la canción 'Footloose' de Kenny Loggins?",
+      "items": [],
+      "answer": "Footloose",
+      "note": "Protagonizada por Kevin Bacon."
+    },
+    {
+      "id": "m80_30",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué cantante galesa de voz rasgada interpretó el dramático éxito de 1983 'Total Eclipse of the Heart'?",
+      "items": [],
+      "answer": "Bonnie Tyler",
+      "note": "Originalmente la canción duraba casi 7 minutos."
+    },
+    {
+      "id": "m80_31",
+      "categoryId": "musica_80s",
+      "prompt": "¿En qué famoso destino de playa mexicano se grabó el soleado videoclip de 'Cuando Calienta el Sol' de Luis Miguel (1987)?",
+      "items": [],
+      "answer": "Acapulco",
+      "note": "Un clásico de las playas de los 80."
+    },
+    {
+      "id": "m80_32",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué banda argentina canta los clásicos ochenteros 'La Muralla Verde' (1986) y 'Te Vi en un Tren' (1987)?",
+      "items": [],
+      "answer": "Los Enanitos Verdes",
+      "note": "Formada en Mendoza, Argentina."
+    },
+    {
+      "id": "m80_33",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué cantautor italo-venezolano conquistó el continente en 1988 con el álbum 'Al Norte del Sur', que incluía 'Te Amo' y 'Louis'?",
+      "items": [],
+      "answer": "Franco de Vita",
+      "note": "También incluye el tema 'Será'."
+    },
+    {
+      "id": "m80_34",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué diva estadounidense ganó el Grammy en 1988 con su megaéxito bailable 'I Wanna Dance with Somebody (Who Loves Me)'?",
+      "items": [],
+      "answer": "Whitney Houston",
+      "note": "Primer sencillo de su álbum Whitney (1987)."
+    },
+    {
+      "id": "m80_35",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué banda irlandesa lanzó en 1987 el disco 'The Joshua Tree', con los éxitos 'With or Without You' y 'Where the Streets Have No Name'?",
+      "items": [],
+      "answer": "U2",
+      "note": "Ganó el Grammy a Álbum del Año en 1988."
+    },
+    {
+      "id": "m80_36",
+      "categoryId": "musica_80s",
+      "prompt": "¿Cuál fue el primer videoclip transmitido en la historia de MTV el 1 de agosto de 1981?",
+      "items": [],
+      "answer": "Video Killed the Radio Star (The Buggles)",
+      "note": "Una elección muy irónica para el nacimiento del canal."
+    },
+    {
+      "id": "m80_37",
+      "categoryId": "musica_80s",
+      "prompt": "¿Cuántos premios Grammy ganó Michael Jackson en una sola noche en 1984 gracias al álbum 'Thriller'?",
+      "items": [],
+      "answer": "8 premios Grammy",
+      "note": "Estableció un récord histórico que solo Santana empató en el año 2000."
+    },
+    {
+      "id": "m80_38",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué película juvenil de 1985 cierra con un estudiante levantando el puño al aire mientras suena 'Don't You (Forget About Me)' de Simple Minds?",
+      "items": [],
+      "answer": "El Club de los Cinco (The Breakfast Club)",
+      "note": "Dirigida por John Hughes."
+    },
+    {
+      "id": "m80_39",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué canción de Queen (1984) tuvo su videoclip censurado en MTV Estados Unidos porque la banda salía vestida de mujer parodiando una telenovela británica?",
+      "items": [],
+      "answer": "I Want to Break Free",
+      "note": "Parodiaban la serie inglesa Coronation Street."
+    },
+    {
+      "id": "m80_40",
+      "categoryId": "musica_80s",
+      "prompt": "En el histórico concierto benéfico de julio de 1985 en el estadio de Wembley, Queen dio una presentación considerada la mejor de la historia del rock. ¿Cómo se llamó ese evento?",
+      "items": [],
+      "answer": "Live Aid",
+      "note": "Organizado por Bob Geldof y Midge Ure contra la hambruna en Etiopía."
+    },
+    {
+      "id": "m80_41",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué famosa frase repite Sting al comienzo del videoclip en 3D de 'Money for Nothing' de Dire Straits (1985)?",
+      "items": [],
+      "answer": "I want my MTV",
+      "note": "Fue uno de los primeros videos musicales hechos con animación por computadora."
+    },
+    {
+      "id": "m80_42",
+      "categoryId": "musica_80s",
+      "prompt": "En los primeros MTV Video Music Awards de la historia (1984), ¿qué banda ganó Video del Año con 'You Might Think', derrotando sorpresivamente a 'Thriller'?",
+      "items": [],
+      "answer": "The Cars",
+      "note": "Thriller ganó Mejor Coreografía y Elección del Público, pero no Video del Año."
+    },
+    {
+      "id": "m80_43",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué canción de Prince y The Revolution le valió el Óscar en 1985 por Mejor Banda Sonora Original de Canciones?",
+      "items": [],
+      "answer": "Purple Rain",
+      "note": "También fue el título de la película protagonizada por el propio Prince."
+    },
+    {
+      "id": "m80_44",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué canción de Bruce Springsteen (1984) suele confundirse con un himno puramente patriótico, cuando su letra en realidad critica el abandono a los veteranos de Vietnam?",
+      "items": [],
+      "answer": "Born in the U.S.A.",
+      "note": "Muchos políticos intentaron usarla en campañas sin leer las estrofas."
+    },
+    {
+      "id": "m80_45",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué canción de 1981 de Phil Collins es legendaria por su explosiva entrada de batería después de más de tres minutos de suspenso?",
+      "items": [],
+      "answer": "In the Air Tonight",
+      "note": "El efecto de batería 'gated reverb' definió el sonido de toda la década."
+    },
+    {
+      "id": "m80_46",
+      "categoryId": "musica_80s",
+      "prompt": "¿Cómo se llama la canción interpretada por Irene Cara en 1983, tema principal de 'Flashdance', que ganó el Óscar a Mejor Canción Original?",
+      "items": [],
+      "answer": "Flashdance... What a Feeling",
+      "note": "Producida por el pionero de los sintetizadores Giorgio Moroder."
+    },
+    {
+      "id": "m80_47",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué canción de Tears for Fears (1985) arranca con el verso 'Welcome to your life, there's no turning back'?",
+      "items": [],
+      "answer": "Everybody Wants to Rule the World",
+      "note": "Tema asociado a la Guerra Fría y uno de los himnos del new wave."
+    },
+    {
+      "id": "m80_48",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué cantautor venezolano lanzó en 1983 su clásico homenaje a la montaña capitalina titulado 'Cerro Ávila'?",
+      "items": [],
+      "answer": "Ilan Chester",
+      "note": "Incluido en su famoso álbum Canciones de Todos los Días."
+    },
+    {
+      "id": "m80_49",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué álbum de Soda Stereo de 1986 incluye tanto 'Persiana Americana' como 'Prófugos'?",
+      "items": [],
+      "answer": "Signos",
+      "note": "Fue el tercer álbum de estudio de la banda."
+    },
+    {
+      "id": "m80_50",
+      "categoryId": "musica_80s",
+      "prompt": "¿Qué banda australiana liderada por Michael Hutchence arrasó en 1987 con 'Need You Tonight' y el álbum 'Kick'?",
+      "items": [],
+      "answer": "INXS",
+      "note": "Arrasó en los MTV Video Music Awards de 1988 ganando 5 premios."
     },
     {
       "id": "dk_01",
       "categoryId": "discovery_kids",
-      "prompt": "En \"Los Backyardigans\", cinco amigos convertían su patio trasero en aventuras musicales. Nombra al menos a 3 de los 5 personajes.",
+      "prompt": "En 'Barney y sus amigos', ¿cómo empieza la famosa canción con la que Barney se despide al final de cada episodio?",
       "items": [],
-      "answer": "Pablo (pingüino), Tyrone (alce), Uniqua (criatura rosada), Tasha (hipopótamo) y Austin (canguro).",
-      "note": "Basta con acertar 3 nombres correctamente."
+      "answer": "Te quiero yo, y tú a mí",
+      "note": "La melodía viene de la canción infantil tradicional 'This Old Man'."
     },
     {
       "id": "dk_02",
       "categoryId": "discovery_kids",
-      "prompt": "¿Cómo se llamaba el pueblo lleno de dulces, música y acrobacias donde Sportacus intentaba que los niños hicieran ejercicio mientras Robbie Rotten conspiraba?",
+      "prompt": "¿Cómo se llama el perrito blanco con manchas negras que era la mascota oficial del canal Discovery Kids?",
       "items": [],
-      "answer": "LazyTown (Villa Pereza)",
-      "note": "Vale tanto el nombre en inglés como en español."
+      "answer": "Doki",
+      "note": "Luego obtuvo su propia serie animada de aventuras."
     },
     {
       "id": "dk_03",
       "categoryId": "discovery_kids",
-      "prompt": "¿Cuál era el nombre del pez dorado y la mascota compañera de Doki? ¡Mentira, Doki es un perro! ¿De qué color es la gorra icónica que siempre lleva Doki?",
+      "prompt": "En 'LazyTown', ¿cómo se llama la niña de cabello rosado brillante que se muda al pueblo?",
       "items": [],
-      "answer": "Verde (con un collar azul y medallón amarillo).",
-      "note": "Doki es un perro blanco con manchas negras y gorra verde."
+      "answer": "Stephanie",
+      "note": "Sobrina del alcalde Meanswell."
     },
     {
-      "id": "cme_01",
+      "id": "dk_04",
+      "categoryId": "discovery_kids",
+      "prompt": "¿Cuántos personajes principales forman el grupo de 'Los Backyardigans'?",
+      "items": [],
+      "answer": "5 (Pablo, Tyrone, Uniqua, Tasha y Austin)",
+      "note": "No hace falta nombrarlos todos, basta con decir 5."
+    },
+    {
+      "id": "dk_05",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Peppa Pig', ¿cómo se llama el hermano menor de Peppa?",
+      "items": [],
+      "answer": "George",
+      "note": "Solo dice '¡Dinosaurio!' en los primeros episodios."
+    },
+    {
+      "id": "dk_06",
+      "categoryId": "discovery_kids",
+      "prompt": "¿Qué tipo de animal es Jorge en la serie 'Jorge el Curioso'?",
+      "items": [],
+      "answer": "Un mono",
+      "note": "Vive con El Hombre del Sombrero Amarillo."
+    },
+    {
+      "id": "dk_07",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'LazyTown', ¿cómo se llama el superhéroe de traje azul que hace piruetas y promueve la vida saludable?",
+      "items": [],
+      "answer": "Sportacus",
+      "note": "Interpretado por Magnús Scheving, quien también creó la serie."
+    },
+    {
+      "id": "dk_08",
+      "categoryId": "discovery_kids",
+      "prompt": "¿De qué color es Clifford, el perro gigante protagonista de su serie en Discovery Kids?",
+      "items": [],
+      "answer": "Rojo",
+      "note": "Creció gigante por el amor de su dueña Emily Elizabeth."
+    },
+    {
+      "id": "dk_09",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Los Backyardigans', ¿qué animal es Pablo, el personaje de color azul?",
+      "items": [],
+      "answer": "Un pingüino",
+      "note": "Siempre lleva un corbatín azul y un gorrito con hélice."
+    },
+    {
+      "id": "dk_10",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Pocoyó', ¿de qué color es el gorro y la ropa que siempre lleva puesta Pocoyó?",
+      "items": [],
+      "answer": "Azul",
+      "note": "Su nombre significa 'poco yo'."
+    },
+    {
+      "id": "dk_11",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'LazyTown', ¿cómo se llama el villano de barbilla enorme que odia el ejercicio y se disfraza para arruinar los planes de Sportacus?",
+      "items": [],
+      "answer": "Robbie Rotten (o Robbie Retos)",
+      "note": "Ambas versiones del nombre son válidas."
+    },
+    {
+      "id": "dk_12",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Barney y sus amigos', ¿cómo se llama la dinosauria verde (triceratops) que siempre carga su mantita amarilla?",
+      "items": [],
+      "answer": "Baby Bop",
+      "note": "También le encanta usar zapatillas de ballet rosadas."
+    },
+    {
+      "id": "dk_13",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Los Backyardigans', ¿qué animal es Austin, el personaje de color morado?",
+      "items": [],
+      "answer": "Un canguro",
+      "note": "Es el más tímido del grupo y se mudó último al vecindario."
+    },
+    {
+      "id": "dk_14",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'LazyTown', ¿cómo llama Sportacus a las frutas y verduras que come para recuperar fuerzas?",
+      "items": [],
+      "answer": "Dulces sanos (o Sportscandy)",
+      "note": "Las manzanas son su clásico favorito."
+    },
+    {
+      "id": "dk_15",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Los Backyardigans', ¿dónde ocurren todas sus aventuras imaginarias antes de transformarse en selvas, mares o castillos?",
+      "items": [],
+      "answer": "En el patio trasero que comparten sus casas",
+      "note": "De ahí viene su nombre: 'backyard' (patio trasero)."
+    },
+    {
+      "id": "dk_16",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Barney y sus amigos', ¿cómo se llama el dinosaurio amarillo con gorra roja, hermano mayor de Baby Bop?",
+      "items": [],
+      "answer": "BJ",
+      "note": "Le encantan los pepinillos y los deportes."
+    },
+    {
+      "id": "dk_17",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Peppa Pig', ¿cuál es el juguete favorito de George que lleva a todas partes?",
+      "items": [],
+      "answer": "Señor Dinosaurio",
+      "note": "Es un dinosaurio de peluche verde."
+    },
+    {
+      "id": "dk_18",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Pocoyó', ¿cómo se llama la elefanta rosada con mochila azul que es una de sus mejores amigas?",
+      "items": [],
+      "answer": "Elly",
+      "note": "Le encanta andar en su patineta y tomar el té."
+    },
+    {
+      "id": "dk_19",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Bob el Constructor', cuando cantan 'Bob construye, ¿podrán hacerlo?', ¿qué responden las máquinas a coro?",
+      "items": [],
+      "answer": "¡Sí podremos! (o ¡Sí podemos!)",
+      "note": "Frase inmortal de la canción de entrada."
+    },
+    {
+      "id": "dk_20",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Los Backyardigans', ¿qué hacen los personajes al final de casi todos los episodios cuando les suena la barriga?",
+      "items": [],
+      "answer": "Van a la casa de uno de ellos a comer merienda (bocadillos)",
+      "note": "Cada episodio termina con un snack temático diferente."
+    },
+    {
+      "id": "dk_21",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'LazyTown', ¿qué le sucede a Sportacus si llega a comer azúcar o comida chatarra?",
+      "items": [],
+      "answer": "Pierde toda su energía / sufre un 'colapso de azúcar'",
+      "note": "Se desploma sin fuerzas hasta que alguien le da una fruta o verdura."
+    },
+    {
+      "id": "dk_22",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Barney y sus amigos', ¿qué objeto inanimado cobra vida gracias a la imaginación de los niños para convertirse en Barney?",
+      "items": [],
+      "answer": "Un peluche (muñeco) pequeño de dinosaurio",
+      "note": "Al final de cada capítulo vuelve a ser un peluche."
+    },
+    {
+      "id": "dk_23",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Los Backyardigans', ¿qué animal es Tyrone, el personaje naranja que usa camisa a rayas rojas y azules?",
+      "items": [],
+      "answer": "Un alce",
+      "note": "Es el mejor amigo de Pablo y el más tranquilo del grupo."
+    },
+    {
+      "id": "dk_24",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Charlie y Lola', ¿cuál es la bebida favorita de Lola que nunca puede faltar?",
+      "items": [],
+      "answer": "Leche rosa",
+      "note": "En cambio, odia los tomates y los guisantes."
+    },
+    {
+      "id": "dk_25",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Caillou', ¿cómo se llama la hermana pequeña pelirroja de Caillou?",
+      "items": [],
+      "answer": "Rosie",
+      "note": "Y su gato gris se llama Gilbert."
+    },
+    {
+      "id": "dk_26",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Zoboomafoo', ¿qué tipo de animal exótico era Zoboomafoo, el amigo de los hermanos Kratt?",
+      "items": [],
+      "answer": "Un lémur (sifaka de Coquerel)",
+      "note": "Le encantaba comer garbanzos y mangos para transformarse en títere parlante."
+    },
+    {
+      "id": "dk_27",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Thomas y sus amigos', ¿qué número lleva pintado Thomas en los costados?",
+      "items": [],
+      "answer": "El número 1",
+      "note": "Es una locomotora de tanque azul."
+    },
+    {
+      "id": "dk_28",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Mister Maker', ¿cuánto tiempo tenía exactamente el presentador para completar su reto rápido de manualidades?",
+      "items": [],
+      "answer": "Un minuto ('Un Minuto Make')",
+      "note": "Con un reloj gigante en cuenta regresiva y música de suspenso."
+    },
+    {
+      "id": "dk_29",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Bananas en Pijamas', ¿cómo se llamaban las dos bananas protagonistas que bajaban las escaleras?",
+      "items": [],
+      "answer": "B1 y B2",
+      "note": "Sus vecinos eran tres ositos de peluche y un ratón con sombrero."
+    },
+    {
+      "id": "dk_30",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Los Backyardigans', ¿qué animal es Tasha, la integrante de color amarillo que usa vestido rojo?",
+      "items": [],
+      "answer": "Una hipopótamo",
+      "note": "Suele ser la más decidida y mandona."
+    },
+    {
+      "id": "dk_31",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'El Autobús Mágico', ¿cómo se llama la excéntrica maestra pelirroja que llevaba a sus alumnos de excursión al espacio o dentro del cuerpo humano?",
+      "items": [],
+      "answer": "La Señorita Rizos (Ms. Frizzle)",
+      "note": "Siempre iba acompañada de su lagartija Liz."
+    },
+    {
+      "id": "dk_32",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'LazyTown', ¿en qué vehículo gigante que flota sobre el pueblo vive Sportacus?",
+      "items": [],
+      "answer": "En un dirigible (zepelín / aeronave)",
+      "note": "Desde ahí baja dando volteretas cuando alguien necesita ayuda."
+    },
+    {
+      "id": "dk_33",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Doki', ¿qué insecto luminoso de color verde/amarillo era la amiga inseparable de Doki que lo acompañaba en los comerciales del canal?",
+      "items": [],
+      "answer": "Mundi (una luciérnaga)",
+      "note": "En la serie de Doki se sumaron Oto, Fico, Gabi y Anabella."
+    },
+    {
+      "id": "dk_34",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'My Little Pony: La Magia de la Amistad' (transmitida por Discovery Kids), ¿cómo se llama la poni morada protagonista obsesionada con los libros?",
+      "items": [],
+      "answer": "Twilight Sparkle",
+      "note": "Empieza como unicornio y luego se convierte en princesa alicornio."
+    },
+    {
+      "id": "dk_35",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Peppa Pig', ¿qué animal y nombre tiene la mejor amiga de Peppa?",
+      "items": [],
+      "answer": "Suzy Oveja",
+      "note": "Famosa por la escena donde Peppa le cuelga el teléfono porque Suzy sí sabe silbar."
+    },
+    {
+      "id": "dk_36",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'LazyTown', ¿qué número lleva Sportacus bordado en su traje y en su gorro?",
+      "items": [],
+      "answer": "El número 10",
+      "note": "Robbie Rotten lo parodia en su canción 'Somos el número uno'."
+    },
+    {
+      "id": "dk_37",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Los Backyardigans', ¿cuál de los 5 personajes es el ÚNICO que aparece en absolutamente todos los episodios de la serie?",
+      "items": [],
+      "answer": "Uniqua",
+      "note": "Los demás descansan en varios episodios, pero Uniqua jamás falta."
+    },
+    {
+      "id": "dk_38",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Barney y sus amigos', además de Baby Bop y BJ, en temporadas posteriores se sumó un primo dinosaurio de color naranja fanático de la música. ¿Cómo se llama?",
+      "items": [],
+      "answer": "Riff",
+      "note": "Es un hadrosaurio al que le brillan las zapatillas cuando escucha buena música."
+    },
+    {
+      "id": "dk_39",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'LazyTown', ¿cómo se llama la canción de Robbie Rotten que se volvió uno de los memes musicales más virales de la historia de internet?",
+      "items": [],
+      "answer": "We Are Number One (Somos el número uno)",
+      "note": "Originalmente salió en un episodio de 2014."
+    },
+    {
+      "id": "dk_40",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Los Backyardigans', ¿qué frase típica suele exclamar Tasha cuando algo la sorprende o le molesta?",
+      "items": [],
+      "answer": "¡Oh, por todos los cielos! (Oh, for goodness sakes!)",
+      "note": "Un clásico de su personalidad refinada."
+    },
+    {
+      "id": "dk_41",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Pinky Dinky Doo', ¿qué le pasaba físicamente a Pinky cuando tenía que 'pensar en grande' para resolver un problema?",
+      "items": [],
+      "answer": "Se le inflaba la cabeza gigantesca (como un globo)",
+      "note": "Y luego volvía a su tamaño normal al encontrar la solución."
+    },
+    {
+      "id": "dk_42",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'LazyTown', ¿cómo se llama el niño de cabello rojo obsesionado con los caramelos o el niño egoísta de traje amarillo que siempre grita '¡Es mío!'? (Basta con acertar uno)",
+      "items": [],
+      "answer": "Ziggy (el de los dulces) o Stingy (el egoísta)",
+      "note": "Ziggy ama las paletas y Stingy tiene su famoso carrito amarillo."
+    },
+    {
+      "id": "dk_43",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'El Mundo de Luna', ¿qué animal es Claudio, la mascota que acompaña a Luna y a su hermanito Júpiter en sus experimentos?",
+      "items": [],
+      "answer": "Un hurón",
+      "note": "En su imaginación, Claudio habla con ellos."
+    },
+    {
+      "id": "dk_44",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Peztronauta', ¿cómo se llamaba la esfera mágica de colores que les daba pistas musicales a Peztronauta, Marina y Zico?",
+      "items": [],
+      "answer": "La POP",
+      "note": "Tenían que aplaudir a ritmo para abrirla."
+    },
+    {
+      "id": "dk_45",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Thomas y sus amigos', ¿cómo se llama la isla ficticia donde viven y trabajan todos los trenes?",
+      "items": [],
+      "answer": "La Isla de Sodor",
+      "note": "Gobernada ferroviariamente por Sir Topham Hatt."
+    },
+    {
+      "id": "dk_46",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Dinotren', Buddy fue adoptado por una familia de pteranodones voladores, pero ¿qué especie de dinosaurio era él en realidad?",
+      "items": [],
+      "answer": "Tiranosaurio Rex (T-Rex)",
+      "note": "Descubren su especie viajando en el tren a través del tiempo."
+    },
+    {
+      "id": "dk_47",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Pocoyó', ¿cómo se llama la perrita naranja juguetona que siempre lo acompaña?",
+      "items": [],
+      "answer": "Loula",
+      "note": "Su nombre original era Lula."
+    },
+    {
+      "id": "dk_48",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Mister Maker', además de hacer manualidades, ¿qué cuatro figuras geométricas salían a bailar cantando 'Soy un...'?",
+      "items": [],
+      "answer": "Círculo, triángulo, cuadrado y rectángulo (Las Formas)",
+      "note": "Salían de la estantería de colores."
+    },
+    {
+      "id": "dk_49",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Franny y los zapatos mágicos', ¿qué pasaba cada vez que Franny se probaba un par de zapatos en la zapatería de su abuelo?",
+      "items": [],
+      "answer": "Viajaba mágicamente a distintos lugares del mundo",
+      "note": "A donde fuera, ayudaba a alguien y se traía un recuerdo en su caja."
+    },
+    {
+      "id": "dk_50",
+      "categoryId": "discovery_kids",
+      "prompt": "En 'Los Backyardigans', ¿qué especie de animal es Uniqua?",
+      "items": [],
+      "answer": "No es ningún animal real (es una criatura inventada llamada 'Uniqua')",
+      "note": "Aunque muchos creen que es una hormiga o mariquita, su creadora confirmó que es una especie única."
+    },
+    {
+      "id": "cine_01",
       "categoryId": "cine_mal_explicado",
-      "prompt": "Un señor con serios problemas de ira y alergia al ruido se une a un burro parlanchín para rescatar a una princesa solo porque el gobierno le invadió el terreno.",
+      "prompt": "Un ogro con problemas de manejo de ira adopta a un burro hablador para evitar que el gobierno le expropie su pantano.",
       "items": [],
       "answer": "Shrek",
-      "note": "2001. Todo empezó por recuperar su pantano."
+      "note": "Todo empieza por la invasión de criaturas de cuentos en su patio."
     },
     {
-      "id": "cme_02",
+      "id": "cine_02",
       "categoryId": "cine_mal_explicado",
-      "prompt": "Un niño es abandonado en casa por sus padres irresponsables y, en vez de llamar a la policía, diseña trampas mortales dignas de una película de terror contra dos ladrones.",
+      "prompt": "Un padre viudo recorre todo el océano acompañado de una desconocida con amnesia severa para rescatar a su hijo de un dentista.",
+      "items": [],
+      "answer": "Buscando a Nemo",
+      "note": "P. Sherman, Calle Wallaby 42, Sídney."
+    },
+    {
+      "id": "cine_03",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un barco supuestamente indestructible pierde una pelea contra un cubo de hielo gigante mientras una millonaria se niega a compartir una puerta flotante.",
+      "items": [],
+      "answer": "Titanic",
+      "note": "Debate eterno: Jack sí cabía en la puerta."
+    },
+    {
+      "id": "cine_04",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un león traumatizado huye de sus responsabilidades políticas y pasa años comiendo insectos con dos vagos hasta que un mandril le pega con un palo para que vuelva a trabajar.",
+      "items": [],
+      "answer": "El Rey León",
+      "note": "Hakuna Matata no pagaba las cuentas del reino."
+    },
+    {
+      "id": "cine_05",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un niño que duerme debajo de una escalera descubre que es millonario y pasa años intentando graduarse mientras un señor sin nariz trata de matarlo.",
+      "items": [],
+      "answer": "Harry Potter",
+      "note": "Y casi siempre espera a finales del año escolar para atacar."
+    },
+    {
+      "id": "cine_06",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un niño de ocho años abandonado por su familia negligente defiende su casa usando trampas letales contra dos ladrones en lugar de llamar a la policía.",
       "items": [],
       "answer": "Mi Pobre Angelito (Home Alone)",
-      "note": "Clásico infaltable de diciembre."
+      "note": "Los ladrones sobrevivieron a heridas que habrían mandado a cualquiera al hospital."
     },
     {
-      "id": "cme_03",
+      "id": "cine_07",
       "categoryId": "cine_mal_explicado",
-      "prompt": "Un tipo con exceso de confianza organiza una excursión familiar a una isla temática sin seguro médico y todo se sale de control cuando se va la luz.",
+      "prompt": "Una rata sin permiso sanitario controla a un empleado de cocina jalándole el pelo para engañar a un crítico gastronómico.",
       "items": [],
-      "answer": "Jurassic Park (Parque Jurásico)",
-      "note": "John Hammond literalmente dijo \"no reparamos en gastos\"... excepto en el departamento de sistemas."
+      "answer": "Ratatouille",
+      "note": "En la vida real les habrían cerrado el restaurante el primer día."
+    },
+    {
+      "id": "cine_08",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Dos hermanas con pésima comunicación emocional casi congelan un país entero porque a una le dio un ataque de ansiedad en su propia fiesta.",
+      "items": [],
+      "answer": "Frozen",
+      "note": "Y la otra se comprometió con un desconocido el mismo día."
+    },
+    {
+      "id": "cine_09",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un viejo amargado secuestra accidentalmente a un niño explorador atando miles de globos a su casa para no mudarse a un ancianato.",
+      "items": [],
+      "answer": "Up",
+      "note": "Su destino era justamente el Salto Ángel / Cataratas del Paraíso."
+    },
+    {
+      "id": "cine_10",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un payaso con problemas de salud mental intenta demostrarle a un multimillonario disfrazado de murciélago que la sociedad no sirve para nada.",
+      "items": [],
+      "answer": "Batman: El Caballero de la Noche (The Dark Knight)",
+      "note": "Heath Ledger ganó el Óscar póstumo por este papel."
+    },
+    {
+      "id": "cine_11",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un coleccionista de piedras brillantes desaparece a la mitad del universo porque aparentemente nunca se le ocurrió duplicar los recursos en vez de borrar gente.",
+      "items": [],
+      "answer": "Avengers: Infinity War",
+      "note": "Thanos y su lógica económica cuestionable."
+    },
+    {
+      "id": "cine_12",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un muñeco de plástico con crisis existencial intenta deshacerse del compañero nuevo de trabajo porque le quitaron el puesto favorito del jefe.",
+      "items": [],
+      "answer": "Toy Story",
+      "note": "Woody literalmente lanzó a Buzz por la ventana."
+    },
+    {
+      "id": "cine_13",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un adolescente viaja al pasado, casi evita su propio nacimiento porque su mamá se enamora de él, y arregla todo tocando guitarra en un baile escolar.",
+      "items": [],
+      "answer": "Volver al Futuro (Back to the Future)",
+      "note": "Marty McFly inventando el rock en 1955."
+    },
+    {
+      "id": "cine_14",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un señor que se niega a crecer secuestra niños por la ventana para llevarlos a una isla donde pelea contra un hombre con prótesis metálica traumatizado por un reloj.",
+      "items": [],
+      "answer": "Peter Pan",
+      "note": "El Capitán Garfio y el cocodrilo tic-tac."
+    },
+    {
+      "id": "cine_15",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un empresario abre un zoológico temático sin pagarle bien al programador de sistemas y el fin de semana de pruebas termina en tragedia laboral.",
+      "items": [],
+      "answer": "Jurassic Park",
+      "note": "Todo se derrumbó por Dennis Nedry."
+    },
+    {
+      "id": "cine_16",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un hombre le paga a un equipo de desconocidos para meterse en los sueños de su competidor empresarial y convencerlo de que su papá no lo quería lo suficiente.",
+      "items": [],
+      "answer": "El Origen (Inception)",
+      "note": "Y todavía debatimos si el trompo cayó o no."
+    },
+    {
+      "id": "cine_17",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Una estudiante nueva se infiltra en el grupo de las populares para destruirlas desde adentro, pero termina convirtiéndose en la líder tóxica del colegio.",
+      "items": [],
+      "answer": "Chicas Pesadas (Mean Girls)",
+      "note": "Los miércoles vestimos de rosa."
+    },
+    {
+      "id": "cine_18",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un grupo de amigos pasa tres películas caminando sin transporte público solo para botar a la basura una joya que le heredó un tío.",
+      "items": [],
+      "answer": "El Señor de los Anillos",
+      "note": "Más de 9 horas de caminata hasta Mordor."
+    },
+    {
+      "id": "cine_19",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Dos empleados del sector energético descubren que hacer reír a los niños es más rentable que asustarlos, tras introducir ilegalmente a una bebé en la planta.",
+      "items": [],
+      "answer": "Monsters, Inc.",
+      "note": "Sulley, Mike Wazowski y Boo."
+    },
+    {
+      "id": "cine_20",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un niño roba la guitarra de un difunto famoso para entrar a un concurso de talentos y termina atrapado en una oficina de migración llena de esqueletos.",
+      "items": [],
+      "answer": "Coco",
+      "note": "Sin foto en la ofrenda no cruzas el puente."
+    },
+    {
+      "id": "cine_21",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Una joven rubia entra a una de las mejores facultades de derecho del mundo únicamente para darle celos a su exnovio, y gana un juicio gracias a sus conocimientos de peluquería.",
+      "items": [],
+      "answer": "Legalmente Rubia (Legally Blonde)",
+      "note": "El famoso truco de la permanente y el agua."
+    },
+    {
+      "id": "cine_22",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un oficinista aburrido descubre que su vida entera es una simulación y aprende artes marciales descargándolas en su cerebro como si fueran un archivo ZIP.",
+      "items": [],
+      "answer": "Matrix",
+      "note": "'Sé kung-fu'."
+    },
+    {
+      "id": "cine_23",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un alcalde irresponsable se niega a cerrar las playas para no perder la temporada turística mientras un pez gigante se come a los visitantes.",
+      "items": [],
+      "answer": "Tiburón (Jaws)",
+      "note": "Dirigida por Steven Spielberg en 1975."
+    },
+    {
+      "id": "cine_24",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un joven granjero es reclutado por un anciano ermitaño para unirse a un grupo rebelde y destruir una infraestructura gubernamental del tamaño de una luna.",
+      "items": [],
+      "answer": "Star Wars: Una Nueva Esperanza",
+      "note": "Luke Skywalker y la Estrella de la Muerte."
+    },
+    {
+      "id": "cine_25",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Una familia entera falsifica currículums para trabajar en la mansión de unos millonarios y termina arruinando por completo una fiesta infantil en el jardín.",
+      "items": [],
+      "answer": "Parásitos (Parasite)",
+      "note": "Primera película en idioma distinto al inglés en ganar Mejor Película en los Óscar."
+    },
+    {
+      "id": "cine_26",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un adolescente con pésima reputación le fabrica una prótesis artesanal a una criatura peligrosa y transforma toda la cultura de su pueblo vikingo.",
+      "items": [],
+      "answer": "Cómo Entrenar a tu Dragón",
+      "note": "Hipo y Chimuelo."
+    },
+    {
+      "id": "cine_27",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un carro arrogante destroza la calle principal de un pueblo olvidado y le toca pagar servicio comunitario asfaltándola mientras aprende a ser humilde.",
+      "items": [],
+      "answer": "Cars",
+      "note": "Rayo McQueen en Radiador Springs."
+    },
+    {
+      "id": "cine_28",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Una familia se muda al campo y casi no habla nunca porque cada vez que alguien deja caer un objeto aparecen unos vecinos extremadamente intolerantes al ruido.",
+      "items": [],
+      "answer": "Un Lugar en Silencio (A Quiet Place)",
+      "note": "Caminar descalzos sobre arena como estilo de vida."
+    },
+    {
+      "id": "cine_29",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un oso sin experiencia laboral consigue el puesto de mayor rango en un templo de artes marciales solo por caer del cielo en una silla amarrada a cohetes.",
+      "items": [],
+      "answer": "Kung Fu Panda",
+      "note": "Po, el Guerrero Dragón."
+    },
+    {
+      "id": "cine_30",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Dos agentes del FBI se disfrazan de herederas millonarias con un maquillaje espantoso y sorprendentemente nadie en la alta sociedad sospecha nada.",
+      "items": [],
+      "answer": "¿Y Dónde Están las Rubias? (White Chicks)",
+      "note": "Terry Crews cantando 'A Thousand Miles' es cine puro."
+    },
+    {
+      "id": "cine_31",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un empleado de paquetería sufre un accidente laboral, queda varado sin internet durante años y desarrolla un apego emocional extremo hacia un balón de voleibol.",
+      "items": [],
+      "answer": "Náufrago (Cast Away)",
+      "note": "¡Wiiiilsooon!"
+    },
+    {
+      "id": "cine_32",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un corredor de bolsa estafa inversionistas con traje caro, organiza fiestas ilegales en la oficina y termina dando charlas motivacionales vendiendo bolígrafos.",
+      "items": [],
+      "answer": "El Lobo de Wall Street",
+      "note": "'Véndeme este bolígrafo'."
+    },
+    {
+      "id": "cine_33",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Una mujer atrapada en un cuerpo perfecto empieza a pensar en la muerte, se le aplanan los pies y viaja a California para resolver su crisis existencial.",
+      "items": [],
+      "answer": "Barbie",
+      "note": "Y Ken descubre el patriarcado y los caballos."
+    },
+    {
+      "id": "cine_34",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un científico con estrés laboral dirige un proyecto grupal secreto en medio del desierto que se sale de control y le quita el sueño el resto de su vida.",
+      "items": [],
+      "answer": "Oppenheimer",
+      "note": "Ganadora del Óscar a Mejor Película en 2024."
+    },
+    {
+      "id": "cine_35",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un estudiante universitario mordido por un bicho de laboratorio decide hacerse fotógrafo independiente para venderle selfies disfrazado a un jefe que lo odia.",
+      "items": [],
+      "answer": "Spider-Man",
+      "note": "J. Jonah Jameson siempre pide fotos del Hombre Araña."
+    },
+    {
+      "id": "cine_36",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un hombre pasa décadas corriendo sin rumbo, invierte en una 'empresa de frutas' y le cuenta toda su vida a desconocidos en una parada de autobús.",
+      "items": [],
+      "answer": "Forrest Gump",
+      "note": "La 'empresa de frutas' era Apple."
+    },
+    {
+      "id": "cine_37",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Dos padres glotones comen sin pagar en un restaurante vacío, terminan convertidos en ganado y su hija menor tiene que trabajar en un spa para sacarlos del lío.",
+      "items": [],
+      "answer": "El Viaje de Chihiro",
+      "note": "Obra maestra de Studio Ghibli."
+    },
+    {
+      "id": "cine_38",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un empleado con insomnio crónico funda un club clandestino de golpes junto a un vendedor de jabones artesanales que resulta tener un problema grave de existencia.",
+      "items": [],
+      "answer": "El Club de la Pelea (Fight Club)",
+      "note": "La primera regla es no hablar de ello."
+    },
+    {
+      "id": "cine_39",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un padre de familia odia su trabajo en una aseguradora, se pone ropa ajustada a escondidas de su esposa y casi arruina la vida familiar por culpa de un fanático despechado con capa.",
+      "items": [],
+      "answer": "Los Increíbles",
+      "note": "Edna Moda tenía razón: ¡nada de capas!"
+    },
+    {
+      "id": "cine_40",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Una recién graduada acepta un puesto de asistente sin haber leído nunca la revista donde trabaja y renuncia tirando su celular a una fuente en París.",
+      "items": [],
+      "answer": "El Diablo Viste a la Moda",
+      "note": "Miranda Priestly y el monólogo del suéter azul cerúleo."
+    },
+    {
+      "id": "cine_41",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Cinco empleados con personalidades extremas casi destruyen la estabilidad mental de una niña de 11 años porque perdieron unas pelotas brillantes durante una mudanza.",
+      "items": [],
+      "answer": "Intensamente (Inside Out)",
+      "note": "Alegría, Tristeza, Furia, Temor y Desagrado."
+    },
+    {
+      "id": "cine_42",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un tipo con serios problemas de alergia al sol y un perro gigante pelean por el afecto de una adolescente que casi nunca cambia de expresión facial.",
+      "items": [],
+      "answer": "Crepúsculo (Twilight)",
+      "note": "Edward, Jacob y Bella."
+    },
+    {
+      "id": "cine_43",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un señor acepta cuidar un hotel vacío en invierno con su familia y termina escribiendo la misma oración cientos de veces en una máquina de escribir.",
+      "items": [],
+      "answer": "El Resplandor (The Shining)",
+      "note": "Jack Nicholson y la famosa escena de la puerta."
+    },
+    {
+      "id": "cine_44",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un profesor con métodos educativos altamente demandables le arroja sillas a un estudiante universitario para comprobar si lleva bien el ritmo.",
+      "items": [],
+      "answer": "Whiplash",
+      "note": "'¿Me apuro o me atraso?'."
+    },
+    {
+      "id": "cine_45",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un padre se va a trabajar lejos por culpa de unas tormentas de polvo, vuelve décadas después igual de joven y le ayuda a su hija con física desde detrás de una biblioteca.",
+      "items": [],
+      "answer": "Interestelar (Interstellar)",
+      "note": "El famoso teseracto detrás del librero de Murph."
+    },
+    {
+      "id": "cine_46",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un hombre que vive en un pueblo donde todo es demasiado perfecto sospecha cuando su esposa hace comerciales en la cocina y decide escapar en bote hasta chocar con el cielo.",
+      "items": [],
+      "answer": "The Truman Show",
+      "note": "Protagonizada por Jim Carrey."
+    },
+    {
+      "id": "cine_47",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un hombre con bufanda adopta a tres niñas huérfanas únicamente como tapadera para robar un cuerpo celeste, pero termina yendo emocionado a sus clases de ballet.",
+      "items": [],
+      "answer": "Mi Villano Favorito (Despicable Me)",
+      "note": "Gru, los Minions y el robo de la Luna."
+    },
+    {
+      "id": "cine_48",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un contador pasa casi veinte años cavando un hueco detrás de un póster en su cuarto solo para mudarse a arreglar botes en una playa de México.",
+      "items": [],
+      "answer": "Sueños de Fuga (The Shawshank Redemption)",
+      "note": "Zihuatanejo, México."
+    },
+    {
+      "id": "cine_49",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Un niño que ve gente que nadie más nota recibe terapia gratuita de un psicólogo que aún no se ha dado cuenta de su propia situación vital.",
+      "items": [],
+      "answer": "El Sexto Sentido (The Sixth Sense)",
+      "note": "Uno de los giros de trama más famosos del cine."
+    },
+    {
+      "id": "cine_50",
+      "categoryId": "cine_mal_explicado",
+      "prompt": "Dos empleados discuten sobre el nombre de las hamburguesas en Europa, alguien no suelta un maletín brillante y un boxeador vuelve a casa por un reloj con una historia muy incómoda.",
+      "items": [],
+      "answer": "Pulp Fiction (Tiempos Violentos)",
+      "note": "Royale con queso, dirigido por Quentin Tarantino."
     },
     {
       "id": "r26_01",
       "categoryId": "resumen_2026",
-      "prompt": "El Mundial de Fútbol 2026 hizo historia por disputarse por primera vez en tres países sede simultáneamente. ¿Cuáles fueron los 3 países anfitriones?",
+      "prompt": "¿Qué tres países fueron anfitriones de la Copa Mundial de la FIFA 2026?",
       "items": [],
       "answer": "Estados Unidos, México y Canadá",
-      "note": "También fue el primero con 48 selecciones."
+      "note": "Primer Mundial organizado conjuntamente por tres países."
     },
     {
       "id": "r26_02",
       "categoryId": "resumen_2026",
-      "prompt": "En 2026 se cumplieron 50 años de la fundación de una de las empresas tecnológicas más famosas del mundo, nacida en un garaje en 1976. ¿De qué empresa hablamos?",
+      "prompt": "Según el horóscopo chino, ¿de qué animal fue el año 2026?",
+      "items": [],
+      "answer": "El Caballo (Caballo de Fuego)",
+      "note": "El año nuevo chino de 2026 comenzó el 17 de febrero."
+    },
+    {
+      "id": "r26_03",
+      "categoryId": "resumen_2026",
+      "prompt": "¿Qué artista puertorriqueño protagonizó el espectáculo de medio tiempo del Super Bowl LX en febrero de 2026?",
+      "items": [],
+      "answer": "Bad Bunny",
+      "note": "Se celebró en el Levi's Stadium en Santa Clara, California."
+    },
+    {
+      "id": "r26_04",
+      "categoryId": "resumen_2026",
+      "prompt": "En el esperado regreso de los Vengadores al cine a finales de 2026 ('Avengers: Doomsday'), ¿qué famoso actor volvió a Marvel ahora en el papel del villano Doctor Doom?",
+      "items": [],
+      "answer": "Robert Downey Jr.",
+      "note": "Quien durante años interpretó a Iron Man."
+    },
+    {
+      "id": "r26_05",
+      "categoryId": "resumen_2026",
+      "prompt": "En 'Toy Story 5' (estrenada en 2026), ¿cuál es el gran rival moderno al que se enfrentan Woody, Buzz y los juguetes clásicos?",
+      "items": [],
+      "answer": "La tecnología / las pantallas (una tablet llamada Lilypad)",
+      "note": "Dirigida por Andrew Stanton."
+    },
+    {
+      "id": "r26_06",
+      "categoryId": "resumen_2026",
+      "prompt": "Por primera vez en la historia del fútbol, ¿cuántas selecciones participaron en el Mundial de 2026?",
+      "items": [],
+      "answer": "48 selecciones",
+      "note": "Antes participaban 32 desde Francia 1998."
+    },
+    {
+      "id": "r26_07",
+      "categoryId": "resumen_2026",
+      "prompt": "¿En qué país europeo se celebraron los Juegos Olímpicos de Invierno de febrero de 2026 (Milano-Cortina)?",
+      "items": [],
+      "answer": "Italia",
+      "note": "Entre Milán y Cortina d'Ampezzo."
+    },
+    {
+      "id": "r26_08",
+      "categoryId": "resumen_2026",
+      "prompt": "En febrero de 2026, ¿qué gigantesca franquicia de videojuegos y anime de monstruos de bolsillo celebró oficialmente su 30 aniversario?",
+      "items": [],
+      "answer": "Pokémon",
+      "note": "Los juegos originales (Rojo y Verde) salieron en Japón el 27 de febrero de 1996."
+    },
+    {
+      "id": "r26_09",
+      "categoryId": "resumen_2026",
+      "prompt": "¿En qué ciudad de Estados Unidos jugó la selección de Venezuela toda su fase de grupos del Clásico Mundial de Béisbol 2026?",
+      "items": [],
+      "answer": "Miami (en el estadio loanDepot park)",
+      "note": "Sede del Grupo D."
+    },
+    {
+      "id": "r26_10",
+      "categoryId": "resumen_2026",
+      "prompt": "En abril de 2026 llegó a los cines la secuela animada de uno de los videojuegos más famosos de Nintendo, esta vez llevando a su protagonista al espacio. ¿Cuál fue?",
+      "items": [],
+      "answer": "The Super Mario Galaxy Movie (Super Mario Bros. 2)",
+      "note": "Secuela del éxito de taquilla de 2023."
+    },
+    {
+      "id": "r26_11",
+      "categoryId": "resumen_2026",
+      "prompt": "En los Premios Grammy de febrero de 2026, 'DeBÍ TiRAR MáS FOToS' de Bad Bunny hizo historia al ser el primer álbum completamente en español en ganar ¿qué categoría principal?",
+      "items": [],
+      "answer": "Álbum del Año (Album of the Year)",
+      "note": "Ocurrió en la edición 68 de los Grammy."
+    },
+    {
+      "id": "r26_12",
+      "categoryId": "resumen_2026",
+      "prompt": "En la madrugada del 3 de marzo de 2026 pudo verse en Venezuela una 'Luna de Sangre'. ¿Qué fenómeno astronómico causa ese color rojizo?",
+      "items": [],
+      "answer": "Un eclipse lunar total",
+      "note": "La sombra de la Tierra filtra la luz solar dando tonos rojizos a la Luna."
+    },
+    {
+      "id": "r26_13",
+      "categoryId": "resumen_2026",
+      "prompt": "¿Qué mítico estadio se convirtió en 2026 en el primero de la historia en albergar tres partidos inaugurales de la Copa del Mundo?",
+      "items": [],
+      "answer": "El Estadio Azteca (Estadio Ciudad de México)",
+      "note": "Ya había sido sede inaugural en 1970 y 1986."
+    },
+    {
+      "id": "r26_14",
+      "categoryId": "resumen_2026",
+      "prompt": "¿En qué estadio de Estados Unidos se disputó la gran final del Mundial de fútbol 2026?",
+      "items": [],
+      "answer": "MetLife Stadium (Nueva York / Nueva Jersey)",
+      "note": "Casa habitual de los Giants y Jets de la NFL."
+    },
+    {
+      "id": "r26_15",
+      "categoryId": "resumen_2026",
+      "prompt": "En 2026, dos grandes íconos turísticos de Caracas en el Ávila —el Teleférico original y el Hotel Humboldt— cumplieron ¿cuántos años desde su inauguración en 1956?",
+      "items": [],
+      "answer": "70 años",
+      "note": "Fueron inaugurados en 1956."
+    },
+    {
+      "id": "r26_16",
+      "categoryId": "resumen_2026",
+      "prompt": "El 1 de enero de 2026 se cumplieron exactamente 50 años de un evento clave en la historia económica venezolana ocurrido en 1976. ¿Cuál fue?",
+      "items": [],
+      "answer": "La nacionalización del petróleo (inicio operativo de PDVSA)",
+      "note": "Entró en vigencia el 1 de enero de 1976."
+    },
+    {
+      "id": "r26_17",
+      "categoryId": "resumen_2026",
+      "prompt": "¿De qué prestigiosa orquesta estadounidense asumió el venezolano Gustavo Dudamel el cargo de director musical y artístico a partir de la temporada 2026–2027?",
+      "items": [],
+      "answer": "La Filarmónica de Nueva York (New York Philharmonic)",
+      "note": "Tras más de una década al frente de la Filarmónica de Los Ángeles."
+    },
+    {
+      "id": "r26_18",
+      "categoryId": "resumen_2026",
+      "prompt": "Clara Vegas Goetz, quien representa a Venezuela en 2026, hizo historia al ser la primera Miss Venezuela hija de otra ex Miss Venezuela. ¿Quién es su madre?",
+      "items": [],
+      "answer": "Andreína Goetz (Miss Venezuela 1990)",
+      "note": "Primer dúo madre e hija en ganar la corona nacional."
+    },
+    {
+      "id": "r26_19",
+      "categoryId": "resumen_2026",
+      "prompt": "Aunque originalmente la Gran Caracas iba a ser la sede de la Serie del Caribe 2026, ¿a qué ciudad mexicana se trasladó finalmente el torneo?",
+      "items": [],
+      "answer": "Guadalajara, México",
+      "note": "Se disputó en febrero de 2026 en Jalisco."
+    },
+    {
+      "id": "r26_20",
+      "categoryId": "resumen_2026",
+      "prompt": "¿Qué famoso comediante estadounidense presentó por segundo año consecutivo la ceremonia de los Premios Óscar en marzo de 2026?",
+      "items": [],
+      "answer": "Conan O'Brien",
+      "note": "Repitió tras el buen recibimiento de su conducción en 2025."
+    },
+    {
+      "id": "r26_21",
+      "categoryId": "resumen_2026",
+      "prompt": "En mayo de 2026 se estrenó la esperada secuela de una comedia icónica de 2006 ambientada en una revista de moda, reuniendo de nuevo a Meryl Streep y Anne Hathaway. ¿Cuál fue?",
+      "items": [],
+      "answer": "El Diablo Viste a la Moda 2 (The Devil Wears Prada 2)",
+      "note": "Llegó exactamente 20 años después de la original."
+    },
+    {
+      "id": "r26_22",
+      "categoryId": "resumen_2026",
+      "prompt": "¿Cuál fue el subtítulo de la cuarta película de Spider-Man con Tom Holland estrenada en julio de 2026?",
+      "items": [],
+      "answer": "Brand New Day (Un Nuevo Día)",
+      "note": "Dirigida por Destin Daniel Cretton."
+    },
+    {
+      "id": "r26_23",
+      "categoryId": "resumen_2026",
+      "prompt": "¿Qué famosa obra clásica de la literatura griega adaptó Christopher Nolan al cine en julio de 2026 con Matt Damon como protagonista?",
+      "items": [],
+      "answer": "La Odisea (The Odyssey)",
+      "note": "Basada en el poema épico de Homero."
+    },
+    {
+      "id": "r26_24",
+      "categoryId": "resumen_2026",
+      "prompt": "En 'Michael', la película biográfica de Michael Jackson estrenada en 2026, ¿qué familiar real del cantante interpretó al Rey del Pop?",
+      "items": [],
+      "answer": "Su sobrino, Jaafar Jackson",
+      "note": "Hijo de Jermaine Jackson."
+    },
+    {
+      "id": "r26_25",
+      "categoryId": "resumen_2026",
+      "prompt": "Tras años sin estrenos en pantalla grande, ¿qué dupla nacida en Disney+ protagonizó el regreso de Star Wars a los cines en mayo de 2026?",
+      "items": [],
+      "answer": "The Mandalorian y Grogu",
+      "note": "Con Pedro Pascal de vuelta como Din Djarin."
+    },
+    {
+      "id": "r26_26",
+      "categoryId": "resumen_2026",
+      "prompt": "En abril de 2026, ¿qué gigante tecnológico fundado en un garaje de California en 1976 cumplió 50 años?",
       "items": [],
       "answer": "Apple",
       "note": "Fundada el 1 de abril de 1976 por Steve Jobs, Steve Wozniak y Ronald Wayne."
     },
     {
-      "id": "r26_03",
+      "id": "r26_27",
       "categoryId": "resumen_2026",
-      "prompt": "En este 2026, ¿qué ciudad italiana (junto con Cortina d'Ampezzo) fue la sede de los Juegos Olímpicos de Invierno?",
+      "prompt": "El 4 de julio de 2026, Estados Unidos celebró un aniversario muy redondo de su Declaración de Independencia. ¿Cuántos años cumplió?",
       "items": [],
-      "answer": "Milán (Milano-Cortina 2026)",
-      "note": "Se celebraron en febrero de 2026."
+      "answer": "250 años (Semiquincentenario)",
+      "note": "Declaración firmada el 4 de julio de 1776."
+    },
+    {
+      "id": "r26_28",
+      "categoryId": "resumen_2026",
+      "prompt": "¿Qué marca automotriz estadounidense debutó en 2026 como el equipo número 11 de la parrilla de Fórmula 1?",
+      "items": [],
+      "answer": "Cadillac",
+      "note": "Respaldada por General Motors."
+    },
+    {
+      "id": "r26_29",
+      "categoryId": "resumen_2026",
+      "prompt": "¿Qué marca alemana de los cuatro aros debutó oficialmente en 2026 como escudería propia en la Fórmula 1 tras adquirir Sauber?",
+      "items": [],
+      "answer": "Audi",
+      "note": "Coincidiendo con el gran cambio reglamentario de motores."
+    },
+    {
+      "id": "r26_30",
+      "categoryId": "resumen_2026",
+      "prompt": "En 2026 Barcelona conmemoró los 100 años de la muerte de Antoni Gaudí junto al hito de culminar la torre central de ¿qué famosa basílica?",
+      "items": [],
+      "answer": "La Sagrada Família",
+      "note": "La Torre de Jesucristo, la más alta del templo."
+    },
+    {
+      "id": "r26_31",
+      "categoryId": "resumen_2026",
+      "prompt": "El 12 de agosto de 2026 ocurrió un eclipse solar total histórico visible en Groenlandia, Islandia y ¿qué país hispanohablante?",
+      "items": [],
+      "answer": "España",
+      "note": "Fue el primer eclipse total solar visible en la península ibérica en más de un siglo."
+    },
+    {
+      "id": "r26_32",
+      "categoryId": "resumen_2026",
+      "prompt": "¿Qué equipo de la NFL ganó el Super Bowl LX en febrero de 2026 derrotando a los New England Patriots?",
+      "items": [],
+      "answer": "Seattle Seahawks",
+      "note": "Ganaron 29-13 en Santa Clara."
+    },
+    {
+      "id": "r26_33",
+      "categoryId": "resumen_2026",
+      "prompt": "Tras sus canonizaciones a finales de 2025, 2026 fue el primer año completo en que Venezuela veneró oficialmente a sus dos primeros santos católicos. ¿Quiénes son?",
+      "items": [],
+      "answer": "San José Gregorio Hernández y Santa Carmen Rendiles",
+      "note": "Canonizados en octubre de 2025."
+    },
+    {
+      "id": "r26_34",
+      "categoryId": "resumen_2026",
+      "prompt": "En la película live-action de 'Moana' estrenada en 2026, ¿qué actor volvió a interpretar al semidiós Maui, esta vez en persona?",
+      "items": [],
+      "answer": "Dwayne 'La Roca' Johnson",
+      "note": "Fue la voz original del personaje en la película animada de 2016."
+    },
+    {
+      "id": "r26_35",
+      "categoryId": "resumen_2026",
+      "prompt": "¿Hacia qué destino espacial planificó la NASA enviar astronautas en 2026 con la misión Artemis II, el primer viaje tripulado tan lejos desde 1972?",
+      "items": [],
+      "answer": "La Luna (sobrevuelo/órbita lunar)",
+      "note": "Prepara el terreno para el futuro alunizaje de Artemis III."
+    },
+    {
+      "id": "r26_36",
+      "categoryId": "resumen_2026",
+      "prompt": "¿Qué tres animales representaron a Canadá, México y Estados Unidos como las mascotas oficiales del Mundial 2026 (Maple, Zayu y Clutch)?",
+      "items": [],
+      "answer": "Un alce (Canadá), un jaguar (México) y un águila calva (EE. UU.)",
+      "note": "Se vale aceptar si aciertan los tres animales aunque sin orden exacto."
+    },
+    {
+      "id": "r26_37",
+      "categoryId": "resumen_2026",
+      "prompt": "¿Qué deporte de nieve debutó oficialmente por primera vez en la historia olímpica durante Milano-Cortina 2026?",
+      "items": [],
+      "answer": "El esquí de montaña (ski mountaineering / skimo)",
+      "note": "Combina ascenso y descenso en montaña."
+    },
+    {
+      "id": "r26_38",
+      "categoryId": "resumen_2026",
+      "prompt": "¿Qué animalitos eran Tina y Milo, las mascotas oficiales de los Juegos Olímpicos y Paralímpicos de Invierno 2026?",
+      "items": [],
+      "answer": "Armiños",
+      "note": "Sus nombres vienen de Cor-tina y Milo-n (Milán)."
+    },
+    {
+      "id": "r26_39",
+      "categoryId": "resumen_2026",
+      "prompt": "En abril de 2026 se cumplieron 200 años de 'La Cosiata', el movimiento surgido en Valencia que impulsó la separación de Venezuela de la Gran Colombia. ¿Quién lo lideró?",
+      "items": [],
+      "answer": "José Antonio Páez",
+      "note": "Ocurrió en abril de 1826."
+    },
+    {
+      "id": "r26_40",
+      "categoryId": "resumen_2026",
+      "prompt": "En junio de 2026 se celebró el bicentenario de la gran cumbre de unión hispanoamericana convocada por Simón Bolívar en 1826. ¿Cómo se llamó?",
+      "items": [],
+      "answer": "El Congreso Anfictiónico de Panamá",
+      "note": "Se inauguró el 22 de junio de 1826."
+    },
+    {
+      "id": "r26_41",
+      "categoryId": "resumen_2026",
+      "prompt": "El 25 de julio de 2026, ¿cuántos años exactos cumplió la ciudad de Caracas desde su fundación en 1567?",
+      "items": [],
+      "answer": "459 años",
+      "note": "Fundada el 25 de julio de 1567."
+    },
+    {
+      "id": "r26_42",
+      "categoryId": "resumen_2026",
+      "prompt": "¿Quién fue el mánager que dirigió a la selección de Venezuela en el Clásico Mundial de Béisbol 2026?",
+      "items": [],
+      "answer": "Omar López",
+      "note": "También dirigió al equipo en la edición de 2023."
+    },
+    {
+      "id": "r26_43",
+      "categoryId": "resumen_2026",
+      "prompt": "¿Qué capital caribeña albergó en 2026 la edición centenaria (100 años) de los Juegos Centroamericanos y del Caribe?",
+      "items": [],
+      "answer": "Santo Domingo (República Dominicana)",
+      "note": "Los juegos se crearon en 1926."
+    },
+    {
+      "id": "r26_44",
+      "categoryId": "resumen_2026",
+      "prompt": "¿Qué capital europea fue sede de la edición número 70 del Festival de la Canción de Eurovisión en mayo de 2026?",
+      "items": [],
+      "answer": "Viena (Austria)",
+      "note": "Tras la victoria del austriaco JJ en 2025."
+    },
+    {
+      "id": "r26_45",
+      "categoryId": "resumen_2026",
+      "prompt": "¿Qué capital europea estrenó circuito en el calendario de la Fórmula 1 en 2026 con un trazado semiurbano apodado 'Madring'?",
+      "items": [],
+      "answer": "Madrid (España)",
+      "note": "Ubicado alrededor del recinto ferial IFEMA."
+    },
+    {
+      "id": "r26_46",
+      "categoryId": "resumen_2026",
+      "prompt": "En los Grammy de febrero de 2026, Kendrick Lamar y SZA ganaron Grabación del Año con 'Luther'. ¿Qué cantante ganó Canción del Año con 'Wildflower'?",
+      "items": [],
+      "answer": "Billie Eilish",
+      "note": "Escrita junto a su hermano Finneas."
+    },
+    {
+      "id": "r26_47",
+      "categoryId": "resumen_2026",
+      "prompt": "En mayo de 2026 se cumplieron exactamente 30 años desde que una venezolana ganó el Miss Universo en Las Vegas (1996). ¿Quién fue?",
+      "items": [],
+      "answer": "Alicia Machado",
+      "note": "Fue la cuarta corona de Miss Universo para Venezuela."
+    },
+    {
+      "id": "r26_48",
+      "categoryId": "resumen_2026",
+      "prompt": "En marzo de 2026 Ryan Gosling protagonizó la película de ciencia ficción 'Project Hail Mary', basada en una novela del mismo autor de 'The Martian' ('Misión Rescate'). ¿Quién es el autor?",
+      "items": [],
+      "answer": "Andy Weir",
+      "note": "Narra la historia de un profesor que despierta solo en una nave espacial."
+    },
+    {
+      "id": "r26_49",
+      "categoryId": "resumen_2026",
+      "prompt": "En febrero de 2026, ¿qué legendaria saga de aventuras de Nintendo protagonizada por Link cumplió 40 años?",
+      "items": [],
+      "answer": "The Legend of Zelda",
+      "note": "El primer juego salió en Japón el 21 de febrero de 1986."
+    },
+    {
+      "id": "r26_50",
+      "categoryId": "resumen_2026",
+      "prompt": "¿Qué reconocido piloto mexicano regresó a la Fórmula 1 en 2026 como uno de los pilotos titulares de la debutante escudería Cadillac?",
+      "items": [],
+      "answer": "Sergio 'Checo' Pérez",
+      "note": "Junto a Valtteri Bottas."
     },
     {
       "id": "emb_01",
       "categoryId": "detector_embustes",
-      "prompt": "3 verdades y 1 mentira sobre Venezuela: ¿Cuál es la MENTIRA?",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
       "items": [
-        "El Salto Ángel es la cascada ininterrumpida más alta del mundo.",
-        "El Relámpago del Catatumbo ocurre principalmente sobre el Lago de Maracaibo.",
-        "La Cruz del Ávila se enciende tradicionalmente desde el 1 de noviembre.",
-        "Las Torres de Parque Central fueron durante décadas los edificios más altos de Sudamérica."
+        "La miel pura de abeja prácticamente nunca se vence ni se pudre.",
+        "Las jirafas tienen la misma cantidad de vértebras en el cuello que los humanos (7).",
+        "Los peces dorados (goldfish) solo tienen una memoria de 3 segundos.",
+        "Los pulpos tienen tres corazones y sangre de color azul."
       ],
-      "answer": "Afirmación 3: La Cruz del Ávila se enciende tradicionalmente el 1 de diciembre (no el 1 de noviembre), aunque a veces han adelantado la Navidad.",
-      "note": "Las otras tres afirmaciones son completamente reales."
+      "answer": "La 3 (Los peces dorados pueden recordar cosas durante meses, no 3 segundos).",
+      "note": "El mito de los 3 segundos es completamente falso."
     },
     {
       "id": "emb_02",
       "categoryId": "detector_embustes",
-      "prompt": "3 verdades y 1 mentira sobre tradiciones de Año Nuevo: ¿Cuál es la MENTIRA?",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
       "items": [
-        "En Venezuela es tradición comer 12 uvas al ritmo de las campanadas pidiendo deseos.",
-        "Salir a dar una vuelta a la cuadra con una maleta busca atraer viajes en el nuevo año.",
-        "En Japón se comen fideos largos (Toshikoshi Soba) para simbolizar una vida larga.",
-        "En Dinamarca es tradición lanzar tomates a la puerta de los vecinos para darles buena suerte."
+        "El Salto Ángel en Venezuela es la caída de agua ininterrumpida más alta del mundo.",
+        "Los toros se enfurecen específicamente porque ven el color rojo de la capa.",
+        "Los flamencos nacen de color gris o blanco y se vuelven rosados por lo que comen.",
+        "Las nutrias marinas suelen tomarse de las manos al dormir para no separarse."
       ],
-      "answer": "Afirmación 4: En Dinamarca lo que rompen contra la puerta de amigos y familiares son platos viejos, ¡no tomates!",
-      "note": "Cuantos más platos rotos amanecen frente a tu puerta, más amigos tienes."
+      "answer": "La 2 (Los toros son daltónicos al rojo; reaccionan al movimiento de la tela, no al color).",
+      "note": "Un mito taurino súper difundido."
     },
     {
       "id": "emb_03",
       "categoryId": "detector_embustes",
-      "prompt": "3 mentiras y 1 verdad sobre ciencia y curiosidades: ¿Cuál es la ÚNICA VERDAD?",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
       "items": [
-        "Los flamencos nacen de color rosado brillante desde el primer día.",
-        "Un día en Venus dura más tiempo que un año entero en Venus.",
-        "El sonido viaja más rápido en el espacio exterior que en el aire.",
-        "La Gran Muralla China es el único monumento visible a simple vista desde la Luna."
+        "El diamante y la mina de un lápiz (grafito) están hechos del mismo elemento: carbono.",
+        "Las manzanas flotan en el agua porque cerca del 25% de su volumen es aire.",
+        "La Gran Muralla China se puede ver fácilmente a simple vista desde la Luna.",
+        "En el vacío del espacio el sonido no puede viajar."
       ],
-      "answer": "Afirmación 2: Un día sidéreo en Venus (243 días terrestres) es más largo que su año orbital (225 días terrestres).",
-      "note": "Los flamencos nacen grises, en el espacio no viaja el sonido y la Muralla no se ve a simple vista desde la Luna."
+      "answer": "La 3 (Ninguna construcción humana se ve a simple vista desde la Luna).",
+      "note": "Incluso desde la Estación Espacial es dificilísima de distinguir sin lente."
+    },
+    {
+      "id": "emb_04",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "Los vikingos usaban cascos con cuernos en la mayoría de sus batallas.",
+        "El animal nacional oficial de Escocia es el unicornio.",
+        "Albert Einstein reprobó matemáticas en la escuela primaria.",
+        "Los seres humanos solo utilizamos el 10% de nuestro cerebro."
+      ],
+      "answer": "La 2 (El unicornio es oficialmente el animal nacional de Escocia desde hace siglos).",
+      "note": "Las otras tres son mitos populares falsos."
+    },
+    {
+      "id": "emb_05",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "El bambú es botánicamente un tipo de pasto gigante, no un árbol.",
+        "El chocolate blanco contiene los mismos sólidos de cacao que el chocolate oscuro, pero blanqueados.",
+        "El maní (cacahuete) es una legumbre, no un fruto seco verdadero.",
+        "El tomate y el aguacate son botánicamente frutas."
+      ],
+      "answer": "La 2 (El chocolate blanco no tiene sólidos de cacao; se hace con manteca de cacao, azúcar y leche).",
+      "note": "Por eso muchos puristas dicen que ni siquiera es chocolate real."
+    },
+    {
+      "id": "emb_06",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "La Coca-Cola era originalmente de color verde antes de añadirle colorante caramelo.",
+        "La Torre Eiffel puede crecer hasta unos 15 centímetros en verano por el calor.",
+        "Si te tragas un chicle, tu estómago tarda 7 años en digerirlo.",
+        "El músculo más fuerte del cuerpo humano es la lengua."
+      ],
+      "answer": "La 2 (La dilatación térmica del hierro hace que la Torre Eiffel se estire en verano).",
+      "note": "La Coca-Cola siempre fue marrón y el chicle no se queda 7 años."
+    },
+    {
+      "id": "emb_07",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "La Antártida es técnicamente el desierto más grande del planeta.",
+        "Mercurio es el planeta más caliente del Sistema Solar por ser el más cercano al Sol.",
+        "Júpiter tiene el día más corto del Sistema Solar (dura menos de 10 horas).",
+        "Saturno es menos denso que el agua, por lo que flotaría en una piscina gigante."
+      ],
+      "answer": "La 2 (Venus es más caliente que Mercurio debido a su densa atmósfera y efecto invernadero).",
+      "note": "Venus supera los 460 °C de forma constante."
+    },
+    {
+      "id": "emb_08",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "Venezuela ha ganado 10 coronas de Miss Universo.",
+        "Simón Bolívar falleció en su casa natal en Caracas.",
+        "El Pico Bolívar en Mérida supera los 6.000 metros de altura.",
+        "El Relámpago del Catatumbo tiene el Récord Guinness a la mayor concentración de relámpagos del mundo."
+      ],
+      "answer": "La 4 (El Catatumbo ostenta el Récord Guinness mundial de relámpagos).",
+      "note": "Bolívar murió en Santa Marta, Venezuela tiene 7 Miss Universo y el Pico Bolívar mide ~4.978 m."
+    },
+    {
+      "id": "emb_09",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "El sudor humano recién salido es prácticamente inodoro; el olor lo causan las bacterias.",
+        "Las uñas de las manos crecen más rápido que las uñas de los pies.",
+        "El cabello y las uñas siguen creciendo varios días después de que una persona muere.",
+        "Los dientes son la única parte del cuerpo humano cuyo esmalte no puede regenerarse solo."
+      ],
+      "answer": "La 3 (No siguen creciendo; la piel se deshidrata y retrae, dando esa ilusión óptica).",
+      "note": "Un clásico mito forense."
+    },
+    {
+      "id": "emb_10",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "Las mariposas perciben el sabor de las cosas usando sus patas.",
+        "Las avestruces esconden la cabeza bajo la tierra cuando sienten peligro.",
+        "Los camellos almacenan agua líquida dentro de sus jorobas.",
+        "Los murciélagos son completamente ciegos y no pueden ver nada."
+      ],
+      "answer": "La 1 (Las mariposas tienen sensores gustativos en las patas para probar flores y hojas).",
+      "note": "Los camellos guardan grasa en la joroba y los murciélagos sí ven."
+    },
+    {
+      "id": "emb_11",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "Los tiburones existen en la Tierra desde antes de que existieran los árboles.",
+        "La Universidad de Oxford es más antigua que el Imperio Azteca.",
+        "La imprenta de Gutenberg se inventó después de la llegada de Colón a América.",
+        "Cleopatra vivió más cerca en el tiempo del lanzamiento del iPhone que de la construcción de la Gran Pirámide."
+      ],
+      "answer": "La 3 (Gutenberg inventó la imprenta hacia 1440, más de 50 años ANTES de 1492).",
+      "note": "Las tres comparaciones locas de tiempo sí son 100% reales."
+    },
+    {
+      "id": "emb_12",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "El plástico de burbujas (bubble wrap) fue inventado originalmente como papel tapiz 3D.",
+        "El velcro fue inventado por la NASA específicamente para los trajes del Apolo 11.",
+        "La plastilina Play-Doh nació originalmente como limpiador de hollín para paredes.",
+        "El enjuague bucal Listerine se creó originalmente como antiséptico quirúrgico."
+      ],
+      "answer": "La 2 (El velcro lo inventó el ingeniero suizo George de Mestral en 1941 inspirándose en semillas pegadas a su perro).",
+      "note": "La NASA lo popularizó después, pero no lo inventó."
+    },
+    {
+      "id": "emb_13",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "El encendedor (yesquero) se inventó antes que los fósforos de fricción.",
+        "El primer televisor a color se vendió antes que la primera radio comercial.",
+        "La comida enlatada se inventó 20 años después del abrelatas moderno.",
+        "El teléfono fue patentado antes que la primera máquina de fax."
+      ],
+      "answer": "La 1 (El encendedor de Döbereiner se creó en 1823; los fósforos de fricción en 1826).",
+      "note": "Las latas existieron casi 50 años antes que el abrelatas, y el fax se patentó en 1843."
+    },
+    {
+      "id": "emb_14",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "Nokia empezó en el siglo XIX como una fábrica de papel y también vendía botas de goma.",
+        "Nintendo fue fundada en 1889 fabricando cartas japonesas de juego.",
+        "Samsung comenzó en 1938 comercializando pescado seco, fideos y comestibles.",
+        "Ferrari comenzó originalmente fabricando tractores agrícolas antes de pasar a carros deportivos."
+      ],
+      "answer": "La 4 (Quien empezó fabricando tractores fue Lamborghini, no Ferrari).",
+      "note": "Ferruccio Lamborghini fundó su marca tras discutir con Enzo Ferrari por el embrague de su auto."
+    },
+    {
+      "id": "emb_15",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "Un rayo puede ser alrededor de cinco veces más caliente que la superficie del Sol.",
+        "La Luna produce una pequeña cantidad de luz propia gracias a minerales radiactivos.",
+        "Urano gira prácticamente acostado de lado en comparación con los demás planetas.",
+        "Un día en Venus (una rotación sobre su eje) dura más que un año en Venus."
+      ],
+      "answer": "La 2 (La Luna no emite luz propia; solo refleja la luz del Sol).",
+      "note": "Un día sidéreo en Venus dura 243 días terrestres y su año 225."
+    },
+    {
+      "id": "emb_16",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "La frontera terrestre más larga de Francia es con Brasil.",
+        "La frontera terrestre más larga de Francia es con España.",
+        "La frontera terrestre más larga de Francia es con Alemania.",
+        "La frontera terrestre más larga de Francia es con Italia."
+      ],
+      "answer": "La 1 (Gracias a la Guayana Francesa, su frontera más larga es con Brasil: 730 km).",
+      "note": "Uno de los datos geográficos más tramposos del mundo."
+    },
+    {
+      "id": "emb_17",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "Las huellas dactilares de los koalas son casi idénticas a las de los seres humanos.",
+        "La caca de los wombats (marsupiales australianos) tiene forma de cubo.",
+        "Los hipopótamos producen un sudor rojizo/rosado que funciona como protector solar natural.",
+        "Los elefantes son los únicos mamíferos terrestres capaces de saltar los cuatro pies a la vez a gran altura."
+      ],
+      "answer": "La 4 (Al revés: los elefantes adultos NO pueden saltar; siempre mantienen al menos una pata en el suelo).",
+      "note": "Lo de los koalas, wombats e hipopótamos es 100% real."
+    },
+    {
+      "id": "emb_18",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "Netflix nació como un canal de televisión por cable en Canadá.",
+        "YouTube fue creado originalmente como una plataforma de citas en video.",
+        "Instagram fue diseñado originalmente como una app exclusiva para compartir recetas de cocina.",
+        "WhatsApp comenzó como una red social para encontrar compañeros de gimnasio."
+      ],
+      "answer": "La 2 (YouTube se lanzó inicialmente en 2005 bajo el eslogan 'Tune In, Hook Up' como web de citas).",
+      "note": "Como nadie subía videos de citas, abrieron la plataforma a cualquier tipo de video."
+    },
+    {
+      "id": "emb_19",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "La primera película animada de la historia en ser nominada a Mejor Película en los Óscar fue 'El Rey León'.",
+        "Los actores de voz originales de Mickey y Minnie Mouse (Wayne Allwine y Russi Taylor) estuvieron casados en la vida real.",
+        "Toy Story 2 fue borrada casi por completo por error en Pixar y se salvó gracias a una copia casera de una empleada en permiso de maternidad.",
+        "Walt Disney es la persona que más premios Óscar ha ganado en toda la historia (26 en total)."
+      ],
+      "answer": "La 1 (La primera fue 'La Bella y la Bestia' en 1991, tres años antes de El Rey León).",
+      "note": "El accidente de Toy Story 2 fue con un comando `rm -rf *`."
+    },
+    {
+      "id": "emb_20",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "Botánicamente, el cambur (banano) es una baya pero la fresa no lo es.",
+        "Botánicamente, la fresa es una baya pero el cambur (banano) no lo es.",
+        "Botánicamente, ni la fresa ni el cambur ni el tomate tienen semillas.",
+        "Botánicamente, la piña crece bajo tierra como la papa."
+      ],
+      "answer": "La 1 (En botánica, el cambur, el kiwi y la patilla son bayas; la fresa y la frambuesa no).",
+      "note": "La biología siempre complica el supermercado."
+    },
+    {
+      "id": "emb_21",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "El Parque Nacional Canaima se encuentra ubicado en el estado Amazonas.",
+        "La Ciudad Universitaria de la UCV en Caracas es Patrimonio de la Humanidad de la UNESCO.",
+        "Miguel Cabrera es el único venezolano que ha ganado la Triple Corona de bateo en la MLB.",
+        "Alejandro 'Patón' Carrasquel fue el primer venezolano en jugar en las Grandes Ligas (1939)."
+      ],
+      "answer": "La 1 (El Parque Nacional Canaima está ubicado en el estado Bolívar, no en Amazonas).",
+      "note": "Un detalle geográfico clásico de Venezuela."
+    },
+    {
+      "id": "emb_22",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "En el Vaticano existen cajeros automáticos con la opción de menú en latín.",
+        "En Singapur está prohibida la importación y venta comercial de chicle (salvo fines médicos).",
+        "En Suiza es ilegal tener un solo conejillo de indias (cobaya) porque son animales sociales que se deprimen solos.",
+        "En Japón hay oficialmente más máquinas expendedoras que habitantes humanos."
+      ],
+      "answer": "La 4 (Aunque Japón tiene unos 4 millones de máquinas, su población supera los 120 millones).",
+      "note": "Lo de los cajeros en latín y los conejillos de indias en Suiza es completamente cierto."
+    },
+    {
+      "id": "emb_23",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "Martin Luther King Jr. y Ana Frank nacieron exactamente en el mismo año (1929).",
+        "Leonardo da Vinci terminó de pintar la Mona Lisa en menos de dos semanas.",
+        "Napoleón Bonaparte medía menos de 1,50 metros y era el general más bajito de Francia.",
+        "La guerra más corta registrada en la historia duró 3 días completos."
+      ],
+      "answer": "La 1 (Tanto Ana Frank como Martin Luther King Jr. nacieron en 1929).",
+      "note": "La guerra más corta (Anglo-Zanzíbar) duró unos 38 minutos, y Napoleón medía ~1,68 m."
+    },
+    {
+      "id": "emb_24",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "El juego Monopoly nació originalmente para criticar los abusos de los monopolios, no para celebrarlos.",
+        "A Ernő Rubik, inventor del cubo de Rubik, le tomó un mes entero resolver su propio cubo por primera vez.",
+        "El nombre 'Lego' proviene del apellido de su fundador sueco, Magnus Lego.",
+        "El nombre completo oficial de la muñeca Barbie es Barbara Millicent Roberts."
+      ],
+      "answer": "La 3 (Lego es danesa, fue fundada por Ole Kirk Christiansen y viene del danés 'leg godt': jugar bien).",
+      "note": "Todo un clásico de las marcas."
+    },
+    {
+      "id": "emb_25",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "El ketchup nació en Italia como una salsa dulce para acompañar helados.",
+        "Las papas fritas 'French fries' fueron inventadas por un chef personal de Napoleón en París.",
+        "Las zanahorias originales cultivadas hace siglos eran mayoritariamente moradas y amarillas, no naranjas.",
+        "La pizza hawaiana con piña fue inventada en Honolulu, Hawái."
+      ],
+      "answer": "La 3 (Las zanahorias eran moradas y amarillas hasta que agricultores holandeses popularizaron la naranja).",
+      "note": "La pizza hawaiana la inventó un inmigrante griego en Canadá."
+    },
+    {
+      "id": "emb_26",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "Los delfines usan silbidos únicos para llamarse entre sí, parecidos a nombres propios.",
+        "Los tiburones tienen que dormir boca arriba en el fondo marino para no ahogarse.",
+        "Los cuervos son capaces de reconocer rostros humanos y guardar rencor durante años.",
+        "Las vacas forman vínculos con 'mejores amigas' y se estresan si las separan."
+      ],
+      "answer": "La 2 (Poner a muchos tiburones boca arriba los paraliza en 'inmovilidad tónica', y varias especies deben nadar sin parar para respirar).",
+      "note": "Las otras tres conductas animales están documentadas científicamente."
+    },
+    {
+      "id": "emb_27",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "El Monte Kilimanjaro está ubicado en Sudamérica.",
+        "El Monte Everest es el punto de la superficie terrestre más alejado del centro de la Tierra.",
+        "El volcán Chimborazo en Ecuador es el punto de la superficie terrestre más alejado del centro de la Tierra.",
+        "El Pico Bolívar es más alto que el Aconcagua."
+      ],
+      "answer": "La 3 (Debido al abultamiento ecuatorial de la Tierra, la cima del Chimborazo está más lejos del centro del planeta que el Everest).",
+      "note": "El Everest es el más alto sobre el nivel del mar, pero Chimborazo gana desde el centro terrestre."
+    },
+    {
+      "id": "emb_28",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "En el espacio los astronautas crecen temporalmente unos centímetros porque su columna se estira sin gravedad.",
+        "La lengua de una ballena azul puede pesar tanto como un elefante adulto.",
+        "Los astronautas en microgravedad no pueden derramar lágrimas hacia abajo; se les forma una burbuja de agua en el ojo.",
+        "El sonido viaja unas cuatro veces más lento bajo el agua que en el aire."
+      ],
+      "answer": "La 4 (Es al revés: el sonido viaja unas cuatro veces MÁS RÁPIDO en el agua que en el aire).",
+      "note": "En medios más densos las ondas sonoras se propagan mucho más velozmente."
+    },
+    {
+      "id": "emb_29",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "El primer mensaje enviado por ARPANET en 1969 intentó decir 'LOGIN', pero el sistema colapsó tras enviar solo 'LO'.",
+        "El primer mensaje enviado por el precursor de internet (ARPANET) en 1969 fue 'HOLA MUNDO'.",
+        "La palabra 'Wi-Fi' significa oficialmente 'Wireless Fidelity'.",
+        "El primer correo electrónico de la historia fue enviado por Steve Jobs en 1984."
+      ],
+      "answer": "La 1 (Intentaron escribir LOGIN y la computadora remota se cayó justo después de la 'O').",
+      "note": "Curiosidad bonus: 'Wi-Fi' en realidad fue un nombre comercial sin sigla oficial."
+    },
+    {
+      "id": "emb_30",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "Existen más partidas distintas posibles de ajedrez que átomos en el universo observable.",
+        "La palabra 'robot' proviene de una palabra checa que significa 'trabajo forzado'.",
+        "Una nube cúmulo promedio puede llegar a pesar alrededor de 500 toneladas.",
+        "El agua caliente jamás puede congelarse más rápido que el agua fría bajo ninguna circunstancia."
+      ],
+      "answer": "La 4 (Bajo ciertas condiciones sí puede ocurrir; se conoce como el 'efecto Mpemba').",
+      "note": "Incluso una nube esponjosa pesa como cien elefantes."
+    },
+    {
+      "id": "emb_31",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "La capital oficial de Australia es Sídney.",
+        "En la década de 1830 se llegó a vender ketchup en Estados Unidos como medicina para el estómago.",
+        "Canadá tiene más lagos que el resto de los países del mundo juntos.",
+        "Los pingüinos tienen rodillas, solo que quedan ocultas dentro de su cuerpo y plumaje."
+      ],
+      "answer": "La 1 (La capital de Australia es Canberra, no Sídney).",
+      "note": "Clásico que siempre hace caer a más de uno bajo presión."
+    },
+    {
+      "id": "emb_32",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "Texas es más grande en territorio que Alaska.",
+        "El estado de Alaska es el más al norte y más al oeste de EE. UU., pero Maine es el más al este.",
+        "Hawái es el único estado de Estados Unidos con volcanes activos.",
+        "El estado de Alaska es simultáneamente el más al norte, el más al oeste y el más al este de Estados Unidos."
+      ],
+      "answer": "La 4 (Las islas Aleutianas de Alaska cruzan el meridiano 180°, ubicándola también en el hemisferio oriental).",
+      "note": "Además, Alaska es más del doble de grande que Texas."
+    },
+    {
+      "id": "emb_33",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "Brasil tiene frontera terrestre con todos los países de Sudamérica.",
+        "Casi todo el continente sudamericano está ubicado más al este que la ciudad de Miami.",
+        "Los hipopótamos en realidad no saben nadar; caminan y rebotan sobre el fondo de los ríos.",
+        "El primer video subido a YouTube se llama 'Me at the zoo' y dura menos de 20 segundos."
+      ],
+      "answer": "La 1 (Brasil limita con todos los países sudamericanos EXCEPTO dos: Chile y Ecuador).",
+      "note": "Y sí, Lima (Perú) está más al este que Miami."
+    },
+    {
+      "id": "emb_34",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "Los caracoles pueden dormir hasta tres años seguidos si el clima es muy seco.",
+        "Los gatos son capaces de saborear perfectamente los alimentos dulces.",
+        "Los mosquitos muerden tanto machos como hembras por igual para alimentarse de sangre.",
+        "Las arañas tienen seis patas y dos antenas largas."
+      ],
+      "answer": "La 1 (Algunas especies de caracoles pueden hibernar o estivar hasta 3 años).",
+      "note": "Solo pican las hembras mosquito, las arañas tienen 8 patas y los gatos no detectan lo dulce."
+    },
+    {
+      "id": "emb_35",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "El corazón humano late en promedio unas 100.000 veces al día.",
+        "El pulmón izquierdo humano es ligeramente más grande que el derecho.",
+        "El ácido del estómago humano es lo suficientemente fuerte como para disolver hojas de metal delgadas.",
+        "Los bebés nacen con más huesos que los adultos (alrededor de 300 frente a 206)."
+      ],
+      "answer": "La 2 (El pulmón izquierdo es más PEQUEÑO para dejar espacio al corazón).",
+      "note": "Muchos huesos de los bebés se fusionan al crecer."
+    },
+    {
+      "id": "emb_36",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "Los tacones altos fueron usados originalmente en Persia por soldados hombres para sujetarse mejor en los estribos al montar a caballo.",
+        "La silla eléctrica fue inventada por un dentista estadounidense buscando una alternativa a la horca.",
+        "El primer paracaídas funcional de tela fue inventado para rescatar trabajadores atrapados en los rascacielos de Nueva York.",
+        "Las motosierras fueron inventadas originalmente en el siglo XVIII como herramienta médica para asistir partos difíciles."
+      ],
+      "answer": "La 3 (El paracaídas se probó en Francia en el siglo XVIII mucho antes de que existieran rascacielos).",
+      "note": "Sí, lo de la motosierra obstétrica y los tacones de caballería es 100% histórico."
+    },
+    {
+      "id": "emb_37",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "Sony comenzó en los años 40 fabricando bicicletas plegables para repartidores en Tokio.",
+        "Coca-Cola fue la primera marca en emitir un comercial televisivo en la historia de EE. UU.",
+        "Nintendo operó brevemente hoteles del amor y una compañía de taxis en los años 60 antes de hacer videojuegos.",
+        "McDonald's vendía originalmente hamburguesas de pescado antes de crear la de carne."
+      ],
+      "answer": "La 3 (Nintendo probó negocios rarísimos en los 60, incluyendo taxis Daiya, arroz instantáneo y hoteles del amor).",
+      "note": "El primer comercial de TV en EE. UU. fue de relojes Bulova (1941)."
+    },
+    {
+      "id": "emb_38",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "El autor de 'Alicia en el País de las Maravillas' (Lewis Carroll) era profesor universitario de matemáticas.",
+        "Isaac Newton fue miembro del Parlamento británico y pasó sus últimos años persiguiendo falsificadores de monedas.",
+        "El compositor Beethoven estaba completamente sordo cuando estrenó su famosa Novena Sinfonía.",
+        "Pablo Picasso falleció antes de que el hombre llegara a la Luna en 1969."
+      ],
+      "answer": "La 4 (Picasso murió en 1973, cuatro años DESPUÉS de la llegada a la Luna).",
+      "note": "Solemos ubicar a Picasso mucho más atrás en la historia de lo que estuvo."
+    },
+    {
+      "id": "emb_39",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "En 1932, el ejército australiano desplegó soldados con ametralladoras contra una plaga de emúes y prácticamente perdió la campaña.",
+        "El emperador romano Calígula llegó a considerar nombrar cónsul a su caballo favorito, Incitato.",
+        "George Washington fue el primer presidente en vivir en la Casa Blanca.",
+        "Abraham Lincoln fue un luchador muy exitoso en su juventud y está incluido en el Salón de la Fama Nacional de Lucha de EE. UU."
+      ],
+      "answer": "La 3 (Washington aprobó el diseño, pero murió antes de que se terminara; el primero en vivir allí fue John Adams).",
+      "note": "La 'Gran Guerra del Emú' de Australia es una joya histórica real."
+    },
+    {
+      "id": "emb_40",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "El voleibol nació en Brasil como adaptación playera del tenis.",
+        "El baloncesto se jugó originalmente usando arcos de hierro con redes abiertas desde el primer partido.",
+        "El tenis de mesa (ping-pong) comenzó en la Inglaterra victoriana como un juego de sobremesa usando libros como red y corchos de champaña.",
+        "El ajedrez fue inventado originalmente en Grecia para entrenar estrategas espartanos."
+      ],
+      "answer": "La 3 (Nació en comedores británicos de finales del siglo XIX usando cajas de puros y libros).",
+      "note": "El baloncesto empezó con cestas de duraznos cerradas y el voleibol nació en Massachusetts."
+    },
+    {
+      "id": "emb_41",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "El país de Libia y casi todo el Sahara alguna vez tuvieron ríos, lagos y vegetación verde hace unos miles de años.",
+        "Un día en Mercurio (de amanecer a amanecer) dura el doble que un año completo en Mercurio.",
+        "La Estrella Polar (Polaris) es la estrella más brillante de todo el cielo nocturno.",
+        "Los anillos de Saturno son más jóvenes que los dinosaurios (se formaron cuando los dinosaurios ya caminaban por la Tierra)."
+      ],
+      "answer": "La 3 (La estrella más brillante del cielo nocturno es Sirio; Polaris ni siquiera está entre las 40 más brillantes).",
+      "note": "Muchos creen que Polaris es la más brillante solo por ser famosa para navegar."
+    },
+    {
+      "id": "emb_42",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "Cada papa Pringles tiene una forma única diferente para evitar que se peguen entre sí.",
+        "Las papas Pringles fueron inventadas originalmente para ser enviadas a los astronautas de la misión Apolo 11.",
+        "El creador de las papas Pringles diseñó el tubo cilíndrico basándose en una lata de pelotas de tenis y prohibió que lo enterraran cerca de una.",
+        "Parte de las cenizas del diseñador del tubo de Pringles (Fredric Baur) fueron enterradas en un tubo de Pringles original por petición suya."
+      ],
+      "answer": "La 4 (Fredric Baur pidió expresamente que parte de sus cenizas fueran enterradas en una lata de Pringles sabor original en 2008).",
+      "note": "Su forma matemática se llama paraboloide hiperbólico y todas son idénticas para apilarse."
+    },
+    {
+      "id": "emb_43",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "Entre 1912 y 1948, los Juegos Olímpicos modernos entregaban medallas oficiales en competencias de pintura, literatura y música.",
+        "En los Juegos Olímpicos antiguos, a menudo los atletas competían completamente desnudos.",
+        "El tirón de la cuerda (tug of war) fue un deporte olímpico oficial durante varias ediciones a principios del siglo XX.",
+        "Las medallas de oro olímpicas actuales están fabricadas con oro macizo de 24 quilates."
+      ],
+      "answer": "La 4 (Las medallas de oro actuales son en realidad más de 90% plata recubierta con unos 6 gramos de oro).",
+      "note": "La última vez que fueron de oro macizo fue en 1912."
+    },
+    {
+      "id": "emb_44",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "El primer dominio '.com' registrado en la historia de internet fue 'symbolics.com' en 1985.",
+        "El símbolo arroba (@) fue inventado desde cero en 1971 específicamente para separar el usuario y el servidor en los correos electrónicos.",
+        "El inventor del algoritmo de búsqueda PageRank y cofundador de Google, Larry Page, construyó una impresora de inyección de tinta funcional con piezas de Lego en la universidad.",
+        "La primera cámara web (webcam) del mundo se inventó en Cambridge únicamente para vigilar si todavía quedaba café en una cafetera."
+      ],
+      "answer": "La 2 (El símbolo @ ya existía desde hace siglos en contabilidad y comercio como unidad de peso/precio; Ray Tomlinson solo lo reutilizó en 1971).",
+      "note": "La webcam de la cafetera de Cambridge es una de las mejores historias de la computación."
+    },
+    {
+      "id": "emb_45",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "El país con más pirámides antiguas en el mundo es Sudán.",
+        "El país con más pirámides antiguas en el mundo es México.",
+        "El país con más pirámides antiguas en el mundo es Perú.",
+        "El país con más pirámides antiguas en el mundo es Egipto."
+      ],
+      "answer": "La 1 (Sudán cuenta con más de 200 pirámides nubias, casi el doble que Egipto).",
+      "note": "Son más pequeñas y empinadas que las egipcias, pero muchísimo más numerosas."
+    },
+    {
+      "id": "emb_46",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "Estambul es una de las pocas grandes ciudades del mundo que se extiende físicamente sobre dos continentes distintos.",
+        "El único continente que se extiende por los cuatro hemisferios de la Tierra (norte, sur, este y oeste) es África.",
+        "El canal de Panamá se cruza viajando de oeste a este para ir del océano Atlántico al Pacífico.",
+        "Rusia tiene exactamente la misma cantidad de husos horarios que China."
+      ],
+      "answer": "La 4 (Rusia tiene 11 husos horarios, mientras que toda China utiliza oficialmente uno solo, el horario de Pekín).",
+      "note": "Y sí: por la curva del istmo de Panamá, la salida al Pacífico está más al este que la entrada del Atlántico."
+    },
+    {
+      "id": "emb_47",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "En los años 2000, una pequeña compañía llamada Blockbuster rechazó comprar Netflix por 50 millones de dólares.",
+        "El nombre original de Google antes de llamarse así era 'BackRub'.",
+        "El icónico zumbido del sable de luz de 'Star Wars' nació mezclando el motor de un proyector de cine viejo y la interferencia de un televisor.",
+        "El famoso texto amarillo de apertura de 'Star Wars' se creó con la primera computadora con gráficos 3D de la historia."
+      ],
+      "answer": "La 4 (En 1977 lo hicieron de forma totalmente física, deslizando una cámara sobre letras amarillas impresas en un tablero de vidrio negro).",
+      "note": "Puro ingenio analógico antes del CGI."
+    },
+    {
+      "id": "emb_48",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "Los tiburones son inmunes a cualquier tipo de enfermedad y nunca pueden desarrollar tumores.",
+        "Las jirafas emiten bramidos más fuertes que el rugido de un león para comunicarse a kilómetros.",
+        "Las hormigas no tienen pulmones; respiran a través de pequeños orificios a los lados de su cuerpo.",
+        "Las avispas mueren inmediatamente después de picar una sola vez."
+      ],
+      "answer": "La 3 (Las hormigas respiran por espiráculos a lo largo de su exoesqueleto, sin pulmones).",
+      "note": "Quienes suelen morir al picar son las abejas melíferas, no las avispas; y los tiburones sí pueden tener tumores."
+    },
+    {
+      "id": "emb_49",
+      "categoryId": "detector_embustes",
+      "prompt": "3 VERDADES y 1 MENTIRA — ¿Cuál es la MENTIRA?",
+      "items": [
+        "En Islandia prácticamente no existen mosquitos en la naturaleza.",
+        "En Groenlandia está prohibido por ley construir carreteras que conecten dos ciudades distintas.",
+        "En el pueblo noruego de Longyearbyen (Svalbard) está prácticamente prohibido enterrar fallecidos porque el permafrost impide la descomposición.",
+        "En Japón existe una isla apodada la 'Isla de los Conejos' (Ōkunoshima) poblada por cientos de conejos sueltos."
+      ],
+      "answer": "La 2 (No está prohibido por ley; simplemente no existen carreteras entre ciudades por el hielo, los fiordos y el terreno montañoso).",
+      "note": "En Groenlandia se viaja entre pueblos en barco, avión o helicóptero."
+    },
+    {
+      "id": "emb_50",
+      "categoryId": "detector_embustes",
+      "prompt": "3 MENTIRAS y 1 VERDAD — ¿Cuál es la VERDAD?",
+      "items": [
+        "La sensación de picante no es un sabor detectado por las papilas gustativas, sino una señal de dolor y calor que engaña al cerebro.",
+        "El ají picante más fuerte del mundo quema literalmente el tejido de la lengua elevando su temperatura física a 60 °C.",
+        "Las semillas del ají son el único lugar donde se produce la sustancia picante.",
+        "Tomar agua helada es la forma químicamente más efectiva de disolver la capsaicina del picante."
+      ],
+      "answer": "La 1 (La capsaicina activa receptores de dolor/calor TRPV1 engañando al cerebro sin quemar realmente el tejido).",
+      "note": "La leche funciona mejor que el agua porque la caseína disuelve la capsaicina; el agua solo la esparce."
     }
   ]
 }
